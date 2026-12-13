@@ -1,41 +1,106 @@
 # Clinical Triage Dashboard
-Access here: https://clinical-triage-dashboard.onrender.com
 
-## Overview
-This repository contains the source code for an automated, multi modal clinical triage dashboard. The system is designed to ingest patient symptom presentations via voice or text, extract active and negated medical entities, and assign a standardized urgency score based on the Canadian Triage and Acuity Scale (CTAS). 
+[![CI](https://github.com/farhanitrate0/Clinical-triage-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/farhanitrate0/Clinical-triage-dashboard/actions/workflows/ci.yml)
 
-Rather than relying solely on raw API calls, the architecture implements a custom, stateful multi-agent workflow combined with deterministic auditing layers to safely process complex clinical presentations, handle multi-lingual slang/negations, and mitigate large language model (LLM) hallucinations.
+A research prototype that turns a patient's description of symptoms, typed or spoken, into a suggested urgency level on the Canadian Triage and Acuity Scale (CTAS).
 
-## Technology Stack
-* **Frontend**: Streamlit
-* **Backend**: FastAPI, Uvicorn
-* **AI & Orchestration**: LangGraph, LangChain, Gemini API (via OpenAI compatibility layer)
-* **Audio Processing**: SpeechRecognition, Pydub
-* **Machine Learning**: PyTorch, Hugging Face (LoRA, XLM-RoBERTa pipeline)
-* **Deployment**: Docker, Render Continuous Deployment
+**Live demo:** https://clinical-triage-dashboard.onrender.com
 
-## Key System Features
-* **Multi-Modal Ingestion**: Supports raw text input and live audio transcription utilizing standard speech recognition pipelines.
-* **Multi-Agent Routing**: Executes a directed graph workflow (`Ingestion` -> `Triage` -> `Verifier`) using LangGraph to manage conversational state and payload data.
-* **Independent Verification Node**: Features a deterministic circuit breaker that audits the LLM's output. If an emergent CTAS level (1 or 2) is assigned without corresponding active physiological symptoms, the system flags a hallucination and forces a retry loop.
-* **Edge-Case Shielding**: Implements custom prompt engineering contracts and logical routing to safely parse complex linguistic structures (such as transliterated Hinglish and split negations) while rejecting non-clinical inputs like microphone tests.
-* **LoRA Fine-Tuning Pipeline**: Includes a proof-of-concept Jupyter notebook establishing a Parameter-Efficient Fine-Tuning (PEFT) pipeline on XLM-RoBERTa for future optimization on structured clinical datasets.
+> **Not a medical device.** It has not been clinically validated and must not be used for real triage. Text is sent to Google's Gemini API and audio to Google's speech recognition service, so do not enter real patient information.
 
-## Repository Structure
-* `app.py`: Streamlit frontend UI locked to a clinical light theme.
-* `api.py`: FastAPI asynchronous backend handling endpoint routing and audio conversion.
-* `graph.py`: LangGraph state definitions, node logic, and conditional edge routing.
-* `nlp_utils.py`: Pydantic schemas and LangChain prompting configurations.
-* `lora_finetuning.ipynb`: ML training pipeline architecture.
-* `Dockerfile`: Production environment configuration.
+![The dashboard suggesting CTAS 2 for stroke symptoms](docs/screenshot.png)
 
-## Local Development Setup
+## Design
 
-### Prerequisites
-* Python 3.10+
-* FFmpeg (required for Pydub audio conversion)
+The language model reads the text. It does not choose the level: fixed rules in Python do, so every result can be traced to a finding.
 
-### Environment Variables
-The system requires a Gemini API key to function. Create a `.env` file in the root directory:
-```text
-GOOGLE_API_KEY=your_gemini_api_key_here
+```mermaid
+flowchart LR
+    V[Voice recording] -->|speech to text| T[Symptom text]
+    T --> E[Gemini extraction]
+    E -->|current, denied, past, red flags| R[CTAS rules]
+    R --> D[Suggested level and reason]
+    E -->|call fails| U[Triage unavailable]
+```
+
+- **Extraction.** Gemini returns current, denied and past symptoms in English, plus any emergency red flags. The prompt covers Hinglish, French negations and double negatives.
+- **Two checks for emergencies.** A red flag from the model or a keyword match on a current symptom is enough to raise the level.
+- **Safe failure.** If the model call fails, the app says triage is unavailable and gives no level.
+
+## Triage rules
+
+| Level | Assigned when |
+|---|---|
+| 1, Resuscitation | Unresponsive or not breathing, active seizure, anaphylaxis |
+| 2, Emergent | Stroke signs, severe bleeding, poisoning or overdose, self-harm risk, chest pain, breathing difficulty, fainting, abdominal pain, or symptoms described as severe or crushing |
+| 3, Urgent | Any other current symptom |
+| 4, Less urgent | Only minor complaints, such as cough, sore throat or rash |
+| No level | No current symptoms identified; a clinician should assess |
+
+Level 5 is never assigned. The full lists are in [`triage/rules.py`](triage/rules.py).
+
+## Run locally
+
+Needs Python 3.11 and a [Gemini API key](https://aistudio.google.com/apikey).
+
+```bash
+git clone https://github.com/farhanitrate0/Clinical-triage-dashboard.git
+cd Clinical-triage-dashboard
+pip install -r requirements.txt
+cp .env.example .env          # then add your key
+
+uvicorn triage.api:app --port 8000     # terminal 1
+streamlit run app.py                   # terminal 2
+```
+
+Or with Docker:
+
+```bash
+docker build -t triage .
+docker run -p 8501:8501 --env-file .env triage
+```
+
+## API
+
+| Endpoint | Input | Returns |
+|---|---|---|
+| `POST /triage` | `{"text": "..."}` | Level, reason and findings; `503` if the model is unavailable |
+| `POST /transcribe` | WAV file | Transcript |
+| `GET /health` | | Service status |
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+ruff check .
+```
+
+The tests cover the rules and the API's failure handling. They replace the model, so they need no key.
+
+## Project structure
+
+```
+app.py               Streamlit interface
+triage/
+  api.py             FastAPI endpoints
+  pipeline.py        LangGraph pipeline: extract, then assess
+  extraction.py      Gemini prompt and call
+  rules.py           CTAS rules
+  schemas.py         Data models
+  transcription.py   Speech to text
+tests/               Rule and API tests
+```
+
+## Limitations
+
+- **The rules are illustrative.** They were not written or reviewed by clinicians and use no vital signs, age or medical history.
+- **Accuracy is unmeasured.** There is no labelled evaluation of extraction or triage.
+- **Past and denied symptoms do not raise the level**, even when they would matter clinically.
+- **Voice input is English (US) only.**
+
+## Next steps
+
+1. Build a labelled test set in English, Hinglish and French, and report the under-triage rate.
+2. Have a clinician review the rules.
+3. Add vital signs and age to the assessment.
