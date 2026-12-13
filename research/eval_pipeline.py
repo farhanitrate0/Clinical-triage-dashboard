@@ -1,10 +1,12 @@
-"""Score the Gemini + rules pipeline on the test set.
+"""Score the Gemini + verification + rules pipeline on the test set.
 
-Needs GOOGLE_API_KEY. Predictions are cached, so a rerun only retries failures.
+Needs GOOGLE_API_KEY; GEMINI_MODEL picks the model. Predictions are cached per
+model, so a rerun only asks for what is missing.
 Run from the repository root: python research/eval_pipeline.py
 """
 
 import json
+import os
 import sys
 import time
 
@@ -22,50 +24,55 @@ LEVEL_TO_LABEL = {
     4: "minor",
     None: "none",
 }
-CACHE = ROOT / "results" / "pipeline_cache.json"
+SECONDS_BETWEEN_REQUESTS = 4  # stays under free-tier per-minute limits
 
 
 def main() -> None:
+    model = os.environ.get("GEMINI_MODEL", DEFAULT_MODEL)
     rows = load("test.tsv")
-    CACHE.parent.mkdir(exist_ok=True)
-    cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    cache_path = ROOT / "results" / f"cache_{model}.json"
+    cache_path.parent.mkdir(exist_ok=True)
+    cache = (
+        json.loads(cache_path.read_text(encoding="utf-8"))
+        if cache_path.exists()
+        else {}
+    )
 
-    for number, row in enumerate(rows, 1):
+    for row in rows:
         if row["text"] in cache:
             continue
-        for attempt in range(4):
+        for attempt in range(3):
             try:
                 cache[row["text"]] = run_triage(row["text"]).model_dump()
                 break
             except ExtractionError:
-                time.sleep(15 * (attempt + 1))
+                time.sleep(30 * (attempt + 1))
         else:
-            print(f"Gave up on sentence {number}")
-            continue
-        CACHE.write_text(
+            # Most likely the daily limit: stop instead of failing every sentence.
+            raise SystemExit(f"Stopped at {len(cache)}/{len(rows)}; rerun later")
+        cache_path.write_text(
             json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8"
         )
-        time.sleep(1)
+        time.sleep(SECONDS_BETWEEN_REQUESTS)
 
-    missing = sum(row["text"] not in cache for row in rows)
-    if missing:
-        raise SystemExit(f"{missing} sentences have no result; run again to retry")
-
-    predictions = [LEVEL_TO_LABEL[cache[row["text"]]["level"]] for row in rows]
-    result = {
-        "model": DEFAULT_MODEL,
+    results = [cache[row["text"]] for row in rows]
+    predictions = [LEVEL_TO_LABEL[result["level"]] for result in results]
+    report = {
+        "model": model,
         "test_size": len(rows),
         "scores": score(rows, predictions),
+        "retried": sum(result["attempts"] > 1 for result in results),
+        "unverified": sum(bool(result["unresolved_issues"]) for result in results),
         "errors": [
             {**row, "predicted": prediction}
             for row, prediction in zip(rows, predictions, strict=True)
             if row["label"] != prediction
         ],
     }
-    path = ROOT / "results" / "pipeline.json"
-    path.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(json.dumps(result["scores"], indent=2))
-    for error in result["errors"]:
+    path = ROOT / "results" / f"pipeline_{model}.json"
+    path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(json.dumps({k: v for k, v in report.items() if k != "errors"}, indent=2))
+    for error in report["errors"]:
         print(f"{error['label']} -> {error['predicted']}: {error['text']}")
 
 

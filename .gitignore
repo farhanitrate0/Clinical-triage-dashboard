@@ -6,4 +6,4 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 research/checkpoints/
-research/results/pipeline_cache.json
+research/results/cache_*.json
