@@ -30,4 +30,4 @@ The Clinical Triage Dashboard is an experimental prototype for studying how lang
 * **Model changes:** the hosted model can change behaviour without any change to this code.
 
 ## Not Yet Done
-No accuracy, under-triage or bias evaluation has been carried out.
+Accuracy and under-triage have been measured only on 120 synthetic sentences written by an AI assistant. There is no clinical validation and no bias evaluation.

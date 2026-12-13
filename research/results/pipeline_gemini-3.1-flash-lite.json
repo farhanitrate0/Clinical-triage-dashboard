@@ -1,0 +1,110 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "test_size": 120,
+  "scores": {
+    "overall": {
+      "n": 120,
+      "accuracy": 0.9,
+      "macro_f1": 0.8969220475075277,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "en": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8958333333333334,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8958333333333334,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8985230455818691,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    }
+  },
+  "retried": 2,
+  "unverified": 1,
+  "errors": [
+    {
+      "lang": "en",
+      "label": "minor",
+      "text": "My throat is slightly scratchy.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "en",
+      "label": "minor",
+      "text": "There's an itchy red patch on my forearm.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "en",
+      "label": "minor",
+      "text": "A small rash showed up behind my knee.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "en",
+      "label": "minor",
+      "text": "No trouble breathing, just a dry cough.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "hi",
+      "label": "urgent",
+      "text": "Sir dard se phata ja raha hai.",
+      "predicted": "emergency"
+    },
+    {
+      "lang": "hi",
+      "label": "minor",
+      "text": "Haath par laal khujli wala daana ho gaya hai.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "hi",
+      "label": "minor",
+      "text": "Ghutne ke peeche chhote daane nikle hain.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "hi",
+      "label": "minor",
+      "text": "Saans ki koi dikkat nahi, bas sookhi khansi hai.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "fr",
+      "label": "minor",
+      "text": "J'ai la gorge qui gratte légèrement.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "fr",
+      "label": "minor",
+      "text": "J'ai une plaque rouge qui démange sur l'avant-bras.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "fr",
+      "label": "minor",
+      "text": "Des petits boutons sont apparus derrière mon genou.",
+      "predicted": "urgent"
+    },
+    {
+      "lang": "fr",
+      "label": "minor",
+      "text": "Je respire bien, c'est juste une toux sèche.",
+      "predicted": "urgent"
+    }
+  ]
+}

@@ -26,13 +26,18 @@ Accuracy ranged from 62.5% to 69.2% across seeds. Guessing one class would score
 
 **The model is not usable for triage:** it misses one emergency in three. A likely reason is that template sentences are far less varied than the test sentences, though this has not been tested.
 
+## Comparison with the Gemini pipeline
+
+On the same 120 sentences, Gemini extraction with verification and rules (`gemini-3.1-flash-lite`, one run) scored 90.0% accuracy, 100% emergency recall and 0% under-triage ([results/pipeline_gemini-3.1-flash-lite.json](results/pipeline_gemini-3.1-flash-lite.json)). Two sentences were retried by verification and one stayed unverified; the effect of verification on accuracy was not measured separately.
+
+The comparison favours the pipeline: its rules define the labels.
+
 ## First configuration
 
 The first attempt used learning rate 5e-4 with no warmup or clipping. One seed diverged in the last epoch (25% accuracy); the other two reached 70-71% accuracy and 67-73% emergency recall ([results/lora_first_config.json](results/lora_first_config.json)). The settings were changed because of the training loss spike. The test set had been seen by then, so treat the second run's numbers as indicative.
 
 ## Not yet done
 
-- Comparison with the Gemini and rules pipeline on the same test set. [eval_pipeline.py](eval_pipeline.py) is ready, but the free API tier allows too few requests to finish it.
 - Clinician-written or clinician-labelled data.
 - A local LLM for symptom extraction.
 

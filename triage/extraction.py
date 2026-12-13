@@ -11,7 +11,7 @@ from triage.schemas import SymptomExtraction
 logger = logging.getLogger(__name__)
 
 BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
-DEFAULT_MODEL = "gemini-3.6-flash"
+DEFAULT_MODEL = "gemini-3.1-flash-lite"
 
 SYSTEM_PROMPT = """\
 You extract clinical findings from a patient's own words.

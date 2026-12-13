@@ -7,7 +7,7 @@ A research prototype for explainable symptom triage. A patient's description, ty
 - **Extraction:** Gemini returns current, denied and past symptoms in English, plus emergency red flags.
 - **Triage:** Python rules choose the level and report which finding caused it.
 
-The language model never chooses the level. The accuracy of this pipeline has not yet been measured; that is the next research step (see [Roadmap](#roadmap)).
+The language model never chooses the level. It has been tested only on synthetic sentences (see [Evaluation](#evaluation)).
 
 > **Research prototype.** This is not a medical device and has not been clinically validated. Text is sent to Google's Gemini API and audio to Google's speech recognition service, so do not enter real patient information. See [CLINICAL_SAFETY_AUDIT.md](CLINICAL_SAFETY_AUDIT.md).
 
@@ -42,19 +42,27 @@ These are single runs that show the behaviour. They are not an evaluation.
 | **Safe failure** | If the model call fails, the app reports "triage unavailable" and gives no level |
 | **Two routes to an emergency** | A model red flag or a keyword match on an extracted symptom is enough to raise the level |
 | **Conservative default** | A symptom the rules do not recognise is rated Level 3, not minor |
-| **Multilingual input** | Typed Hinglish and French are translated to English findings (not yet evaluated) |
+| **Multilingual input** | Typed Hinglish and French are translated to English findings (tested on synthetic sentences only) |
 | **Tested rules and failures** | Automated tests for the rules and API errors, run without a model key |
 
 ---
 
-## Experiment: local fine-tuned classifier
+## Evaluation
 
-XLM-RoBERTa was fine-tuned with LoRA to sort symptom sentences into four urgency classes. On 120 English, Hinglish and French test sentences it reached **65% accuracy and 67% emergency recall** (mean of three seeds).
+Both approaches were run on the same 120 test sentences (40 each in English, Hinglish and French):
 
-It misses one emergency in three, so the dashboard does not use it. Training and test sentences are synthetic, written by an AI assistant and not by clinicians. Setup, per-language results and the failed first attempt are in [research/](research/README.md).
+| | Accuracy | Emergency recall | Under-triage rate |
+|---|---|---|---|
+| Gemini extraction + rules (`gemini-3.1-flash-lite`, one run) | 90.0% | 100% | 0.0% |
+| Fine-tuned XLM-RoBERTa with LoRA (mean of three seeds) | 65.0% | 66.7% | 10.6% |
+
+All 12 errors of the Gemini pipeline rated a sentence as more urgent than labelled, mostly minor complaints rated Level 3.
+
+**These numbers are optimistic.** The sentences are synthetic, written by an AI assistant and not by clinicians. The same assistant wrote the rules and the verification checks, and the labels follow the rules' own definitions. They show that the pipeline behaves as designed on this set, not how it would perform on patients.
+
+The dashboard uses the Gemini pipeline. The classifier's setup, per-language results and failed first attempt are in [research/](research/README.md).
 
 ---
-
 ## System Architecture
 
 ```mermaid
@@ -157,7 +165,7 @@ pytest
 
 ## Limitations
 
-- **No evaluation of the live pipeline:** its extraction and triage accuracy have not been measured.
+- **Weak evaluation:** only 120 synthetic sentences, and none written or labelled by clinicians.
 - **Rules are illustrative:** they were not written or reviewed by clinicians and use no vital signs, age or history.
 - **Depends on extraction:** both emergency routes read the model's output, so a symptom it misses is missed by both.
 - **Past and denied symptoms never raise the level**, even when they would matter clinically.
