@@ -7,7 +7,7 @@ A research prototype for explainable symptom triage. A patient's description, ty
 - **Extraction:** Gemini returns current, denied and past symptoms in English, plus emergency red flags.
 - **Triage:** Python rules choose the level and report which finding caused it.
 
-The language model never chooses the level. It has been tested only on synthetic sentences (see [Evaluation](#evaluation)).
+The language model never chooses the level. It has been tested only on synthetic sentences (see [Evaluation](#evaluation)); testing on independently written data is the next research step (see [Future research](#future-research)).
 
 > **Research prototype.** This is not a medical device and has not been clinically validated. Text is sent to Google's Gemini API and audio to Google's speech recognition service, so do not enter real patient information. See [CLINICAL_SAFETY_AUDIT.md](CLINICAL_SAFETY_AUDIT.md).
 
@@ -172,24 +172,41 @@ pytest
 - **Cloud processing:** patient text and audio leave the machine.
 - **Voice input** is transcribed as US English only.
 
+## Future research
+
+**Main question:** how often does LLM-plus-rules triage rate a patient as less urgent than they are, especially for Hinglish and French input, and how close can a local model get?
+
+| Direction | What it would test | Status |
+|---|---|---|
+| Independent test set | Whether results hold on sentences written and labelled by people who have not seen the rules | Next |
+| Local LLM extraction | Accuracy against the hosted model, with patient text staying on the machine | Planned |
+| Value of the verification loop | Under-triage with and without the retry step | Planned |
+| Better local classifier | Whether more varied training data closes the gap to the LLM pipeline | Planned |
+| Local speech recognition (e.g. Whisper) | Spoken Hinglish and French, without a cloud service | Exploring |
+| Clinical inputs | Clinician review of the rules, adding vital signs and age | Exploring |
+| Human sign-off | A clinician confirms or overrides a level before it is recorded | Exploring |
+
 ## Roadmap
 
 - [x] Rule-based triage with traceable reasons and safe failure
 - [x] Verification loop, streamed steps and patient simulation
 - [x] Text and voice input, Docker deployment and a hosted demo
 - [x] Automated tests and continuous integration
-- [x] Proof-of-concept LoRA classifier, evaluated on synthetic English, Hinglish and French sentences
-- [ ] Clinician-labelled test set, reporting under-triage rate for the full pipeline
-- [ ] Local LLM for extraction, so patient text stays on the machine
-- [ ] Local speech recognition (e.g. Whisper) with more languages
-- [ ] Clinician review of the rules, with vital signs and age as inputs
-- [ ] Human sign-off step before a level is recorded
-- [ ] Better training data for the local classifier, compared against the LLM pipeline
+- [x] Proof-of-concept LoRA classifier and a first evaluation on synthetic sentences
+- [ ] Independent, clinician-labelled test set
+- [ ] Local LLM and local speech recognition
+- [ ] Clinician-reviewed rules with vital signs and human sign-off
 
 ---
-
 ## Author
 **Mohd Farhan Ali**
 
 ## License
 Released under the [MIT License](LICENSE). For research use only; not a medical device.
+
+## References
+- Bullard, M. J. et al. *Revisions to the Canadian Emergency Department Triage and Acuity Scale (CTAS) Guidelines 2016.* CJEM, 2017.
+- Conneau, A. et al. *Unsupervised Cross-lingual Representation Learning at Scale.* ACL, 2020.
+- Hu, E. J. et al. *LoRA: Low-Rank Adaptation of Large Language Models.* ICLR, 2022.
+
+The rules in this project are a simplification and do not implement the CTAS guidelines.
