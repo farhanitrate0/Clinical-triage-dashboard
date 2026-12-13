@@ -38,6 +38,7 @@ class TriageDecision(BaseModel):
     level: Literal[1, 2, 3, 4] | None
     label: str
     rationale: str
+    trace: list[str] = Field(default_factory=list)
 
 
 class TriageRequest(BaseModel):

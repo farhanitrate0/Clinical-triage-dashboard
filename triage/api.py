@@ -1,5 +1,7 @@
 """FastAPI service. Failures are reported as errors, never as a triage result."""
 
+import logging
+
 from dotenv import load_dotenv
 from fastapi import FastAPI, File, HTTPException, UploadFile
 
@@ -9,6 +11,8 @@ from triage.schemas import TriageRequest, TriageResult
 from triage.transcription import SpeechServiceError, UnclearAudioError, transcribe
 
 load_dotenv()
+logging.basicConfig(format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+logging.getLogger("triage").setLevel(logging.INFO)
 
 MAX_AUDIO_BYTES = 10 * 1024 * 1024
 UNAVAILABLE = "Triage unavailable. Assess the patient manually."

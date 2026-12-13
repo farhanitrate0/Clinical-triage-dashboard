@@ -37,7 +37,7 @@ These are single runs that show the behaviour. They are not an evaluation.
 
 | | |
 |---|---|
-| **Traceable decisions** | Every level comes from a rule and names the matched symptom or red flag |
+| **Traceable decisions** | Every level comes from a rule, and the dashboard shows a processing log of each check |
 | **Safe failure** | If the model call fails, the app reports "triage unavailable" and gives no level |
 | **Two routes to an emergency** | A model red flag or a keyword match on an extracted symptom is enough to raise the level |
 | **Conservative default** | A symptom the rules do not recognise is rated Level 3, not minor |

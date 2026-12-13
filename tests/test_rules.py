@@ -51,6 +51,14 @@ def test_level_from_red_flag(flag, level):
     assert assess(findings(red_flags=[flag])).level == level
 
 
+def test_trace_records_each_check_in_order():
+    result = assess(findings(active=["chest pain"]))
+    assert result.trace == [
+        "Level 1 check: no red flag or keyword match",
+        "Level 2 check: matched symptom (chest pain)",
+    ]
+
+
 def test_most_urgent_finding_wins():
     result = assess(findings(active=["cough", "chest pain", "seizure"]))
     assert result.level == 1

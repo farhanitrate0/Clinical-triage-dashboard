@@ -93,14 +93,20 @@ def _first_match(symptoms: list[str], patterns: list[str]) -> str | None:
     return None
 
 
-def _decision(level: int | None, rationale: str) -> TriageDecision:
-    return TriageDecision(level=level, label=LABELS[level], rationale=rationale)
+def _decision(level: int | None, rationale: str, trace: list[str]) -> TriageDecision:
+    return TriageDecision(
+        level=level, label=LABELS[level], rationale=rationale, trace=trace
+    )
 
 
 def assess(findings: SymptomExtraction) -> TriageDecision:
-    """Return the most urgent level that any finding supports."""
+    """Return the most urgent level that any finding supports.
+
+    The decision carries a trace of every check made, in order.
+    """
     active = [s.strip().lower() for s in findings.active_symptoms if s.strip()]
     flags = set(findings.red_flags)
+    trace: list[str] = []
 
     for level, level_flags, patterns in (
         (1, LEVEL_1_FLAGS, LEVEL_1_PATTERNS),
@@ -109,17 +115,25 @@ def assess(findings: SymptomExtraction) -> TriageDecision:
         matched_flags = sorted(flags & level_flags)
         if matched_flags:
             names = ", ".join(flag.replace("_", " ") for flag in matched_flags)
-            return _decision(level, f"Red flag: {names}.")
+            trace.append(f"Level {level} check: matched red flag ({names})")
+            return _decision(level, f"Red flag: {names}.", trace)
         matched_symptom = _first_match(active, patterns)
         if matched_symptom:
-            return _decision(level, f"Matched symptom: {matched_symptom}.")
+            trace.append(f"Level {level} check: matched symptom ({matched_symptom})")
+            return _decision(level, f"Matched symptom: {matched_symptom}.", trace)
+        trace.append(f"Level {level} check: no red flag or keyword match")
 
     if not active:
+        trace.append("No current symptoms: no level assigned")
         return _decision(
-            None, "No current symptoms were identified. A clinician should assess."
+            None,
+            "No current symptoms were identified. A clinician should assess.",
+            trace,
         )
 
     if all(symptom.removeprefix("mild ") in MINOR_COMPLAINTS for symptom in active):
-        return _decision(4, "Only minor complaints were identified.")
+        trace.append("Level 4 check: every current symptom is a minor complaint")
+        return _decision(4, "Only minor complaints were identified.", trace)
 
-    return _decision(3, "Symptoms present that need prompt clinical review.")
+    trace.append("Default: a current symptom is not on the minor list, so Level 3")
+    return _decision(3, "Symptoms present that need prompt clinical review.", trace)
