@@ -1,0 +1,6 @@
+# For a CUDA build of torch, install it first from https://pytorch.org
+torch==2.14.1
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+sentencepiece==0.2.3

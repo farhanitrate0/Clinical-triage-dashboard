@@ -1,0 +1,121 @@
+lang	label	text
+en	emergency	There's a heavy pressure on my chest and it goes down my left arm.
+en	emergency	I can't catch my breath even when I'm sitting still.
+en	emergency	My husband suddenly can't speak properly and one side of his mouth is sagging.
+en	emergency	She collapsed and she is not waking up.
+en	emergency	I cut my wrist on glass and the blood will not stop pouring.
+en	emergency	My toddler drank some of the floor cleaner.
+en	emergency	His whole body is jerking and he can't hear us.
+en	emergency	I got stung by a bee and now my tongue and throat are swelling up.
+en	emergency	I have been thinking about ending my life tonight.
+en	emergency	No fever, but the pain in my chest is crushing.
+en	urgent	I've been throwing up since last night.
+en	urgent	My temperature has been 102 for two days.
+en	urgent	I have a pounding headache that won't go away.
+en	urgent	It burns every time I pee.
+en	urgent	I twisted my ankle and it's swollen, I can barely walk on it.
+en	urgent	I feel dizzy whenever I stand up.
+en	urgent	I've had loose motions all day.
+en	urgent	My ear has been aching since Tuesday.
+en	urgent	No chest pain, but I keep feeling nauseous.
+en	urgent	The cough is gone now but I still have a fever.
+en	minor	I've just got a bit of a runny nose.
+en	minor	My throat is slightly scratchy.
+en	minor	There's an itchy red patch on my forearm.
+en	minor	I keep sneezing this morning.
+en	minor	Only a mild cough, nothing else.
+en	minor	My nose is blocked.
+en	minor	A small rash showed up behind my knee.
+en	minor	No trouble breathing, just a dry cough.
+en	minor	I had a fever last week, now it's only a sore throat.
+en	minor	My skin is itchy after using a new soap.
+en	none	Hello, can you hear me?
+en	none	Testing, one two three.
+en	none	I'd like to book my yearly check-up.
+en	none	I need a refill of my blood pressure tablets.
+en	none	No pain, no fever, nothing like that.
+en	none	I had chest pain last year but I'm completely fine now.
+en	none	What time does the clinic close?
+en	none	My headache from yesterday has completely gone.
+en	none	I don't have any cough or cold.
+en	none	I came to collect my lab report.
+hi	emergency	Seene mein bahut bhaari dabav hai aur baayen haath tak dard ja raha hai.
+hi	emergency	Mujhe saans lene mein bahut dikkat ho rahi hai.
+hi	emergency	Papa ka munh ek taraf latak gaya hai aur awaaz ladkhada rahi hai.
+hi	emergency	Woh behosh ho gayi hai aur uth nahi rahi.
+hi	emergency	Haath kat gaya hai aur khoon ruk hi nahi raha.
+hi	emergency	Bachche ne galti se phenyl pee liya.
+hi	emergency	Usko daura pad raha hai, poora sharir kaanp raha hai.
+hi	emergency	Dawai khane ke baad gala sooj gaya hai aur saans atak rahi hai.
+hi	emergency	Mera jeene ka mann nahi karta, khud ko khatam karna chahta hoon.
+hi	emergency	Bukhar nahi hai lekin chhati mein tez dard ho raha hai.
+hi	urgent	Kal raat se ulti ho rahi hai.
+hi	urgent	Do din se tez bukhar chadha hua hai.
+hi	urgent	Sir dard se phata ja raha hai.
+hi	urgent	Peshab karte waqt jalan hoti hai.
+hi	urgent	Pair mud gaya aur sooj gaya hai, chala nahi ja raha.
+hi	urgent	Khade hote hi chakkar aate hain.
+hi	urgent	Subah se dast lage hue hain.
+hi	urgent	Teen din se kaan mein dard hai.
+hi	urgent	Seene mein dard nahi hai par jee machal raha hai.
+hi	urgent	Khansi theek ho gayi par bukhar abhi bhi hai.
+hi	minor	Bas thodi si naak beh rahi hai.
+hi	minor	Gale mein halki kharash hai.
+hi	minor	Haath par laal khujli wala daana ho gaya hai.
+hi	minor	Subah se cheenkein aa rahi hain.
+hi	minor	Sirf halki khansi hai, aur kuch nahi.
+hi	minor	Meri naak band hai.
+hi	minor	Ghutne ke peeche chhote daane nikle hain.
+hi	minor	Saans ki koi dikkat nahi, bas sookhi khansi hai.
+hi	minor	Pichhle hafte bukhar tha, ab bas gala kharab hai.
+hi	minor	Naya sabun lagane ke baad khujli ho rahi hai.
+hi	none	Hello, meri awaaz aa rahi hai?
+hi	none	Testing, ek do teen.
+hi	none	Mujhe saalana check-up ke liye appointment chahiye.
+hi	none	BP ki goliyan khatam ho gayi hain, parcha chahiye.
+hi	none	Na dard hai, na bukhar, aisa kuch nahi.
+hi	none	Pichhle saal seene mein dard hua tha, ab bilkul theek hoon.
+hi	none	Clinic kitne baje band hota hai?
+hi	none	Kal ka sir dard ab bilkul chala gaya.
+hi	none	Mujhe koi khansi zukaam nahi hai.
+hi	none	Main apni report lene aaya hoon.
+fr	emergency	J'ai un poids sur la poitrine qui descend dans le bras gauche.
+fr	emergency	Je n'arrive plus à respirer, même assis.
+fr	emergency	Mon père a soudain la bouche de travers et il parle très mal.
+fr	emergency	Elle s'est effondrée et elle ne se réveille pas.
+fr	emergency	Je me suis coupé et le sang n'arrête pas de couler.
+fr	emergency	Mon fils a avalé du produit ménager.
+fr	emergency	Il convulse et il ne répond plus.
+fr	emergency	Après une piqûre de guêpe, ma gorge gonfle et j'étouffe.
+fr	emergency	J'ai envie de mettre fin à mes jours.
+fr	emergency	Je n'ai pas de fièvre, mais une douleur écrasante dans la poitrine.
+fr	urgent	Je vomis depuis hier soir.
+fr	urgent	J'ai de la fièvre depuis deux jours.
+fr	urgent	J'ai un mal de tête qui ne passe pas.
+fr	urgent	Ça me brûle quand j'urine.
+fr	urgent	Je me suis tordu la cheville, elle est enflée et je marche à peine.
+fr	urgent	J'ai des vertiges quand je me lève.
+fr	urgent	J'ai la diarrhée depuis ce matin.
+fr	urgent	J'ai mal à l'oreille depuis mardi.
+fr	urgent	Pas de douleur à la poitrine, mais j'ai des nausées.
+fr	urgent	La toux est partie mais j'ai encore de la fièvre.
+fr	minor	J'ai juste le nez qui coule un peu.
+fr	minor	J'ai la gorge qui gratte légèrement.
+fr	minor	J'ai une plaque rouge qui démange sur l'avant-bras.
+fr	minor	J'éternue sans arrêt ce matin.
+fr	minor	Seulement une petite toux, rien d'autre.
+fr	minor	J'ai le nez bouché.
+fr	minor	Des petits boutons sont apparus derrière mon genou.
+fr	minor	Je respire bien, c'est juste une toux sèche.
+fr	minor	J'avais de la fièvre la semaine dernière, maintenant j'ai seulement mal à la gorge.
+fr	minor	Ma peau me démange depuis que j'ai changé de savon.
+fr	none	Bonjour, vous m'entendez ?
+fr	none	Test, un deux trois.
+fr	none	Je voudrais prendre rendez-vous pour un bilan annuel.
+fr	none	J'ai besoin de renouveler mon ordonnance pour la tension.
+fr	none	Je n'ai ni douleur ni fièvre.
+fr	none	J'ai eu une douleur à la poitrine l'an dernier, mais tout va bien maintenant.
+fr	none	À quelle heure ferme la clinique ?
+fr	none	Mon mal de tête d'hier a complètement disparu.
+fr	none	Je n'ai ni toux ni rhume.
+fr	none	Je viens chercher mes résultats d'analyse.

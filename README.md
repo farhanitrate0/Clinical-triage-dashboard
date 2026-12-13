@@ -7,7 +7,7 @@ A research prototype for explainable symptom triage. A patient's description, ty
 - **Extraction:** Gemini returns current, denied and past symptoms in English, plus emergency red flags.
 - **Triage:** Python rules choose the level and report which finding caused it.
 
-The language model never chooses the level. Accuracy has not yet been measured; that is the next research step (see [Roadmap](#roadmap)).
+The language model never chooses the level. The accuracy of this pipeline has not yet been measured; that is the next research step (see [Roadmap](#roadmap)).
 
 > **Research prototype.** This is not a medical device and has not been clinically validated. Text is sent to Google's Gemini API and audio to Google's speech recognition service, so do not enter real patient information. See [CLINICAL_SAFETY_AUDIT.md](CLINICAL_SAFETY_AUDIT.md).
 
@@ -43,6 +43,14 @@ These are single runs that show the behaviour. They are not an evaluation.
 | **Conservative default** | A symptom the rules do not recognise is rated Level 3, not minor |
 | **Multilingual input** | Typed Hinglish and French are translated to English findings (not yet evaluated) |
 | **Tested rules and failures** | Automated tests for the rules and API errors, run without a model key |
+
+---
+
+## Experiment: local fine-tuned classifier
+
+XLM-RoBERTa was fine-tuned with LoRA to sort symptom sentences into four urgency classes. On 120 English, Hinglish and French test sentences it reached **65% accuracy and 67% emergency recall** (mean of three seeds).
+
+It misses one emergency in three, so the dashboard does not use it. Training and test sentences are synthetic, written by an AI assistant and not by clinicians. Setup, per-language results and the failed first attempt are in [research/](research/README.md).
 
 ---
 
@@ -88,6 +96,7 @@ Level 5 is never assigned. The full lists are in [triage/rules.py](triage/rules.
 | [triage/schemas.py](triage/schemas.py) | Pydantic data models |
 | [triage/transcription.py](triage/transcription.py) | Speech to text |
 | [tests/](tests/) | Rule and API tests |
+| [research/](research/) | LoRA fine-tuning experiment and evaluation scripts |
 | [Dockerfile](Dockerfile) | Container image |
 
 ---
@@ -136,7 +145,7 @@ pytest
 
 ## Limitations
 
-- **No evaluation:** extraction and triage accuracy have not been measured.
+- **No evaluation of the live pipeline:** its extraction and triage accuracy have not been measured.
 - **Rules are illustrative:** they were not written or reviewed by clinicians and use no vital signs, age or history.
 - **Depends on extraction:** both emergency routes read the model's output, so a symptom it misses is missed by both.
 - **Past and denied symptoms never raise the level**, even when they would matter clinically.
@@ -148,12 +157,13 @@ pytest
 - [x] Rule-based triage with traceable reasons and safe failure
 - [x] Text and voice input, Docker deployment and a hosted demo
 - [x] Automated tests and continuous integration
-- [ ] Labelled test set in English, Hinglish and French, reporting under-triage rate
+- [x] Proof-of-concept LoRA classifier, evaluated on synthetic English, Hinglish and French sentences
+- [ ] Clinician-labelled test set, reporting under-triage rate for the full pipeline
 - [ ] Local LLM for extraction, so patient text stays on the machine
 - [ ] Local speech recognition (e.g. Whisper) with more languages
 - [ ] Clinician review of the rules, with vital signs and age as inputs
 - [ ] Human sign-off step before a level is recorded
-- [ ] Fine-tuning a small multilingual model (LoRA) for extraction, compared against the LLM
+- [ ] Better training data for the local classifier, compared against the LLM pipeline
 
 ---
 
