@@ -10,6 +10,14 @@ from triage.schemas import SymptomExtraction
 
 # topic -> (words in the patient's text, words expected somewhere in the findings)
 TOPICS = {
+    # Expected findings are only terms that the rules rate as Level 2.
+    "stroke signs": (
+        r"\b(droop|slurr|ladkhada"
+        r"|(face|mouth|smile)\b.{0,20}\b(droop|sagg|crooked)"
+        r"|(munh|chehra)\b.{0,25}\b(tedha|latak|jhuk)"
+        r"|bouche.{0,20}(de travers|tordue)|visage qui tombe)",
+        r"stroke|slurred speech|aphasia|hemipar|fac(e|ial).{0,10}droop",
+    ),
     "chest": (r"\b(chest|seene|chhati|poitrine)", r"chest|angina"),
     "breathing": (
         r"\b(breath|saans|respirer|essouffl)",

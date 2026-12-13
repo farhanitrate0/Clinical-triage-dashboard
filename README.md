@@ -82,7 +82,7 @@ The pipeline is a LangGraph state machine with one cycle. Each step is streamed 
 
 ### Verification loop
 
-The checks in [triage/verify.py](triage/verify.py) are deterministic. They flag a topic in the patient's words (chest, breathing, bleeding, seizure, consciousness, poisoning, self-harm) that no finding covers, a symptom listed as both current and denied, or a red flag with no current symptom. If problems remain after two retries, a level 1 or 2 result stands with a warning, and anything lower is withheld for a clinician.
+The checks in [triage/verify.py](triage/verify.py) are deterministic. They flag a topic in the patient's words (stroke signs, chest, breathing, bleeding, seizure, consciousness, poisoning, self-harm) that no finding covers, a symptom listed as both current and denied, or a red flag with no current symptom. If problems remain after two retries, a level 1 or 2 result stands with a warning, and anything lower is withheld for a clinician.
 
 ### Patient simulation
 

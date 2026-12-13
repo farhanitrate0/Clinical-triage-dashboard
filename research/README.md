@@ -30,7 +30,7 @@ Accuracy ranged from 62.5% to 69.2% across seeds. Guessing one class would score
 
 On the same 120 sentences, Gemini extraction with verification and rules (`gemini-3.1-flash-lite`, one run) scored 90.0% accuracy, 100% emergency recall and 0% under-triage ([results/pipeline_gemini-3.1-flash-lite.json](results/pipeline_gemini-3.1-flash-lite.json)). Two sentences were retried by verification and one stayed unverified; the effect of verification on accuracy was not measured separately.
 
-The comparison favours the pipeline: its rules define the labels.
+The comparison favours the pipeline: its rules define the labels. A stroke-sign check was added after this run; applied to the saved answers it raises no new issues, so these numbers are unchanged.
 
 ## First configuration
 

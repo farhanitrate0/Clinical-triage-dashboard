@@ -2,6 +2,7 @@
 
 import json
 
+import pytest
 from fastapi.testclient import TestClient
 from langchain_core.runnables import RunnableLambda
 
@@ -71,6 +72,25 @@ def test_minor_complaint_goes_to_the_standard_queue(monkeypatch):
     result = run_triage("I have a cough")
 
     assert (result.attempts, result.level, result.disposition) == (1, 4, "standard")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "My speech is slurred.",
+        "One side of his mouth is sagging.",
+        "Papa ka munh ek taraf latak gaya hai.",
+        "Mon père a la bouche de travers.",
+    ],
+)
+def test_missed_stroke_signs_are_caught(text):
+    assert find_issues(text, findings()) == [
+        "the text mentions stroke signs but no finding covers it"
+    ]
+    assert (
+        find_issues(text, findings(["slurred speech"], red_flags=["stroke_signs"]))
+        == []
+    )
 
 
 def test_contradictory_findings_are_flagged():
