@@ -38,6 +38,7 @@ These are single runs that show the behaviour. They are not an evaluation.
 | | |
 |---|---|
 | **Traceable decisions** | Every level comes from a rule, and the dashboard shows a processing log of each check |
+| **Self-checking** | Findings that do not match the patient's text are sent back to the model with the problem described |
 | **Safe failure** | If the model call fails, the app reports "triage unavailable" and gives no level |
 | **Two routes to an emergency** | A model red flag or a keyword match on an extracted symptom is enough to raise the level |
 | **Conservative default** | A symptom the rules do not recognise is rated Level 3, not minor |
@@ -57,18 +58,27 @@ It misses one emergency in three, so the dashboard does not use it. Training and
 ## System Architecture
 
 ```mermaid
-flowchart LR
-    A["Voice recording"] -->|"Google speech to text"| B["Symptom text"]
-    B --> C["FastAPI /triage<br/>Pydantic validation"]
-    C --> D["Gemini extraction<br/>structured output"]
-    D -->|"findings + red flags"| E["CTAS rules"]
-    E --> F["Level + reason"]
-    D -->|"call fails"| G["Triage unavailable"]
-    F --> H["Streamlit dashboard"]
-    G --> H
+flowchart TD
+    A["Voice, text or simulated patient"] --> B["FastAPI /triage-stream<br/>Pydantic validation"]
+    B --> C["Extract<br/>Gemini, structured output"]
+    C --> V{"Verify<br/>findings match the text?"}
+    V -->|"no, up to 2 retries with feedback"| C
+    V -->|"yes, or retries used up"| R["Assess<br/>CTAS rules"]
+    R -->|"level 1-2"| E["Emergency care"]
+    R -->|"level 3-4"| S["Standard queue"]
+    R -->|"no level"| H["Clinician review"]
+    C -->|"model call fails"| X["Triage unavailable"]
 ```
 
-Extraction and triage are two steps of a LangGraph pipeline. The API and the interface run in one Docker container, with only the interface exposed.
+The pipeline is a LangGraph state machine with one cycle. Each step is streamed to the dashboard as it finishes. The API and the interface run in one Docker container, with only the interface exposed.
+
+### Verification loop
+
+The checks in [triage/verify.py](triage/verify.py) are deterministic. They flag a topic in the patient's words (chest, breathing, bleeding, seizure, consciousness, poisoning, self-harm) that no finding covers, a symptom listed as both current and denied, or a red flag with no current symptom. If problems remain after two retries, a level 1 or 2 result stands with a warning, and anything lower is withheld for a clinician.
+
+### Patient simulation
+
+"Simulate patient arrival" loads one of 12 scripted patients in English, Hinglish or French and compares the result with the level expected for that case. `python -m triage.simulator` runs them all. The cases were written for this prototype, not by clinicians.
 
 ### Triage rules
 
@@ -89,8 +99,10 @@ Level 5 is never assigned. The full lists are in [triage/rules.py](triage/rules.
 | File | Role |
 |---|---|
 | [app.py](app.py) | Streamlit dashboard |
-| [triage/api.py](triage/api.py) | FastAPI endpoints: `/triage`, `/transcribe`, `/health` |
-| [triage/pipeline.py](triage/pipeline.py) | LangGraph pipeline: extract, then assess |
+| [triage/api.py](triage/api.py) | FastAPI endpoints: `/triage`, `/triage-stream`, `/transcribe`, `/health` |
+| [triage/pipeline.py](triage/pipeline.py) | LangGraph state machine: extract, verify, assess, route |
+| [triage/verify.py](triage/verify.py) | Checks that send extraction back for a retry |
+| [triage/simulator.py](triage/simulator.py) | Scripted patient arrivals |
 | [triage/extraction.py](triage/extraction.py) | Gemini prompt and call |
 | [triage/rules.py](triage/rules.py) | CTAS rules |
 | [triage/schemas.py](triage/schemas.py) | Pydantic data models |
@@ -155,6 +167,7 @@ pytest
 ## Roadmap
 
 - [x] Rule-based triage with traceable reasons and safe failure
+- [x] Verification loop, streamed steps and patient simulation
 - [x] Text and voice input, Docker deployment and a hosted demo
 - [x] Automated tests and continuous integration
 - [x] Proof-of-concept LoRA classifier, evaluated on synthetic English, Hinglish and French sentences

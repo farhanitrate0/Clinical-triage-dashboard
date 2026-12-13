@@ -28,8 +28,19 @@ Never infer a symptom that was not described. For greetings, microphone tests or
 other non-medical text, return four empty lists."""
 
 PROMPT = ChatPromptTemplate.from_messages(
-    [("system", SYSTEM_PROMPT), ("human", "{text}")]
+    [("system", SYSTEM_PROMPT + "{feedback}"), ("human", "{text}")]
 )
+
+
+def _feedback(issues: list[str]) -> str:
+    if not issues:
+        return ""
+    return (
+        "\n\nA check of your previous answer found: "
+        + "; ".join(issues)
+        + ". Read the text again and correct the answer. "
+        "Still never add a symptom that was not described."
+    )
 
 
 class ExtractionError(RuntimeError):
@@ -39,7 +50,8 @@ class ExtractionError(RuntimeError):
     """
 
 
-def extract_symptoms(text: str) -> SymptomExtraction:
+def extract_symptoms(text: str, issues: list[str] | None = None) -> SymptomExtraction:
+    """`issues` are problems found in an earlier answer for the same text."""
     api_key = os.environ.get("GOOGLE_API_KEY")
     if not api_key:
         logger.error("GOOGLE_API_KEY is not set")
@@ -57,7 +69,7 @@ def extract_symptoms(text: str) -> SymptomExtraction:
         chain = PROMPT | llm.with_structured_output(
             SymptomExtraction, method="function_calling"
         )
-        result = chain.invoke({"text": text})
+        result = chain.invoke({"text": text, "feedback": _feedback(issues or [])})
     except Exception as error:
         # The error type only: messages can echo patient text.
         logger.error("Symptom extraction failed: %s", type(error).__name__)

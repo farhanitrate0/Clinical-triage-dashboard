@@ -1,12 +1,15 @@
 """FastAPI service. Failures are reported as errors, never as a triage result."""
 
+import json
 import logging
+from collections.abc import Iterator
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi.responses import StreamingResponse
 
 from triage.extraction import ExtractionError
-from triage.pipeline import run_triage
+from triage.pipeline import run_triage, stream_triage
 from triage.schemas import TriageRequest, TriageResult
 from triage.transcription import SpeechServiceError, UnclearAudioError, transcribe
 
@@ -17,7 +20,7 @@ logging.getLogger("triage").setLevel(logging.INFO)
 MAX_AUDIO_BYTES = 10 * 1024 * 1024
 UNAVAILABLE = "Triage unavailable. Assess the patient manually."
 
-app = FastAPI(title="Clinical Triage API", version="1.0.0")
+app = FastAPI(title="Clinical Triage API", version="1.1.0")
 
 
 @app.get("/health")
@@ -31,6 +34,22 @@ def triage(request: TriageRequest) -> TriageResult:
         return run_triage(request.text)
     except ExtractionError as error:
         raise HTTPException(status_code=503, detail=UNAVAILABLE) from error
+
+
+@app.post("/triage-stream")
+def triage_stream(request: TriageRequest) -> StreamingResponse:
+    """One JSON object per line: each finished step, then the result or an error."""
+
+    def lines() -> Iterator[str]:
+        try:
+            for event in stream_triage(request.text):
+                if "result" in event:
+                    event = {"result": event["result"].model_dump()}
+                yield json.dumps(event) + "\n"
+        except ExtractionError:
+            yield json.dumps({"error": UNAVAILABLE}) + "\n"
+
+    return StreamingResponse(lines(), media_type="application/x-ndjson")
 
 
 @app.post("/transcribe")

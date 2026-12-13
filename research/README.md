@@ -44,5 +44,5 @@ Run from the repository root:
 pip install -r requirements.txt -r research/requirements.txt
 python research/make_train_data.py
 python research/train_lora.py       # a few minutes on a 6 GB GPU
-python research/eval_pipeline.py    # needs GOOGLE_API_KEY
+python research/eval_pipeline.py    # needs GOOGLE_API_KEY; up to 3 model calls per sentence
 ```

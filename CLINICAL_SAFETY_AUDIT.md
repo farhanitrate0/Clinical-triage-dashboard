@@ -9,6 +9,8 @@ The Clinical Triage Dashboard is an experimental prototype for studying how lang
 
 ## Decision Path
 * The language model extracts findings. It does not choose the level.
+* Deterministic checks compare the findings with the patient's text. A mismatch is sent back to the model, at most twice.
+* If the mismatch remains, a level 1 or 2 result is shown with a warning, and any lower level is withheld for a clinician.
 * Fixed rules in `triage/rules.py` choose the level and state the finding that caused it.
 * If the model call fails or returns no structured output, no level is given and the user is told to assess manually.
 * If no current symptoms are identified, no level is given.
@@ -19,7 +21,8 @@ The Clinical Triage Dashboard is an experimental prototype for studying how lang
 * The public interface has no authentication or rate limiting.
 
 ## Known Failure Modes
-* **Missed or mistranslated symptoms:** the rules only see what the model extracted.
+* **Missed or mistranslated symptoms:** the rules only see what the model extracted. Verification catches only a few emergency topics, by keyword.
+* **False alarms from verification:** an unrelated use of a word (such as a blood test in Hinglish) can send a case to clinician review.
 * **Unlisted emergencies:** an emergency with no red flag or keyword is rated Level 3, which under-triages it.
 * **Past and denied findings:** a recently resolved serious symptom does not raise the level.
 * **Over-triage:** words such as "severe" raise the level to 2 whatever they describe.

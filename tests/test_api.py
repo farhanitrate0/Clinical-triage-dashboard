@@ -20,7 +20,7 @@ def test_triage_returns_level_and_findings(monkeypatch):
         past_symptoms=[],
         red_flags=[],
     )
-    monkeypatch.setattr(extraction, "extract_symptoms", lambda text: fake)
+    monkeypatch.setattr(extraction, "extract_symptoms", lambda text, issues=None: fake)
 
     response = client.post("/triage", json={"text": "chest pain, no fever"})
 
@@ -30,7 +30,7 @@ def test_triage_returns_level_and_findings(monkeypatch):
 
 
 def test_model_failure_is_an_error_not_a_low_level(monkeypatch):
-    def fail(text):
+    def fail(text, issues=None):
         raise extraction.ExtractionError("down")
 
     monkeypatch.setattr(extraction, "extract_symptoms", fail)

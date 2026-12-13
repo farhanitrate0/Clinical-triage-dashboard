@@ -47,3 +47,7 @@ class TriageRequest(BaseModel):
 
 class TriageResult(SymptomExtraction, TriageDecision):
     """API response: the decision plus the findings it was based on."""
+
+    disposition: Literal["emergency", "standard", "clinician_review"]
+    attempts: int
+    unresolved_issues: list[str]
