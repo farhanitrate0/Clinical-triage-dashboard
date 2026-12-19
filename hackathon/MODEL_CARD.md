@@ -117,12 +117,12 @@ base = AutoModelForCausalLM.from_pretrained("Qwen/Qwen3.5-2B", dtype="bfloat16")
 model = PeftModel.from_pretrained(base, "<this repo>")
 tok = AutoTokenizer.from_pretrained("Qwen/Qwen3.5-2B")
 msgs = [{"role": "user", "content": "Seene mein tez dard hai aur saans phool rahi hai"}]
-ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
-print(
-    tok.decode(
-        model.generate(ids, max_new_tokens=200, do_sample=False)[0][ids.shape[1] :]
-    )
+inputs = tok.apply_chat_template(
+    msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True
 )
+out = model.generate(**inputs, max_new_tokens=200, do_sample=False)
+n = inputs["input_ids"].shape[1]
+print(tok.decode(out[0][n:], skip_special_tokens=True))
 ```
 
 **Weight-name warning.** The file Adaption exports names its weights

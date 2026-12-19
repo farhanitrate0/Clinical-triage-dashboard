@@ -19,9 +19,12 @@ model = PeftModel.from_pretrained(base, "<path to this model variation>")
 tok = AutoTokenizer.from_pretrained("Qwen/Qwen3.5-2B")
 
 msgs = [{"role": "user", "content": "Seene mein tez dard hai aur saans phool rahi hai"}]
-ids = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt")
-out = model.generate(ids, max_new_tokens=200, do_sample=False)
-print(tok.decode(out[0][ids.shape[1] :], skip_special_tokens=True))
+inputs = tok.apply_chat_template(
+    msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True
+)
+out = model.generate(**inputs, max_new_tokens=200, do_sample=False)
+n = inputs["input_ids"].shape[1]
+print(tok.decode(out[0][n:], skip_special_tokens=True))
 ```
 
 **Input:** one patient message as the user turn, up to about 2,000 characters, with no system prompt (the model was trained on the bare message). Use greedy decoding.
