@@ -1,0 +1,55 @@
+{
+  "name": "tuned-v3",
+  "pipeline": false,
+  "n": 60,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 0.9166666666666666,
+  "active_f1": 0.6428571428571429,
+  "negation_f1": 0.7058823529411765,
+  "levels": {
+    "overall": {
+      "n": 60,
+      "accuracy": 0.9833333333333333,
+      "macro_f1": 0.9852830188679245,
+      "emergency_recall": 0.9629629629629629,
+      "under_triage_rate": 0.016666666666666666
+    },
+    "en": {
+      "n": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 20,
+      "accuracy": 0.95,
+      "macro_f1": 0.957516339869281,
+      "emergency_recall": 0.8888888888888888,
+      "under_triage_rate": 0.05
+    }
+  },
+  "misses": [
+    {
+      "text": "Seene pe bhaari patthar jaisa lag raha hai, baayein haath mein bhi dard hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "back pain",
+          "arm pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

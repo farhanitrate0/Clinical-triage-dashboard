@@ -1,0 +1,1019 @@
+{
+  "Dad grabbed his chest, went grey and collapsed on the kitchen floor.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "My tongue and lips are swelling up after the prawn curry and I'm wheezing.": {
+    "active_symptoms": [
+      "swelling of tongue and lips",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "She's been having a fit for five minutes and her lips are turning blue.": {
+    "active_symptoms": [
+      "convulsion",
+      "cyanosis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure",
+      "anaphylaxis"
+    ]
+  },
+  "I swallowed a handful of my mother's sleeping pills about ten minutes ago.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "My toddler drank some bleach from the bottle under the sink.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "The left side of his face has dropped and he can't hold a cup.": {
+    "active_symptoms": [
+      "facial droop",
+      "dysphagia"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I'm coughing up a lot of bright red blood, about a cupful.": {
+    "active_symptoms": [
+      "hemoptysis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "I can't get a full breath in and my lips feel tingly.": {
+    "active_symptoms": [
+      "dyspnea",
+      "paresthesia"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "He fell off the ladder and now he won't wake up.": {
+    "active_symptoms": [
+      "fall_injury",
+      "unconsciousness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "I've written a goodbye note and I have the rope ready.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "A sudden wall of pain ripped through my abdomen and I've vomited twice.": {
+    "active_symptoms": [
+      "abdominal pain",
+      "vomiting"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My heart is racing, I'm drenched in sweat and feel like I'm about to pass out.": {
+    "active_symptoms": [
+      "palpitations",
+      "sweating",
+      "syncope impending"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "She's bleeding heavily after the delivery and the pad is soaked in minutes.": {
+    "active_symptoms": [
+      "Heavy vaginal bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "My brother's speech is slurred and one side of his body feels numb, it started twenty minutes ago.": {
+    "active_symptoms": [
+      "slurred speech",
+      "hemiparesis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "I've had a pounding headache and a temperature since last night.": {
+    "active_symptoms": [
+      "headache",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My son has been vomiting since lunch and has a tummy ache.": {
+    "active_symptoms": [
+      "vomiting",
+      "abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "It burns when I pee and I need to go all the time.": {
+    "active_symptoms": [
+      "dysuria",
+      "frequent urination"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I twisted my wrist playing cricket and it's puffy and bruised.": {
+    "active_symptoms": [
+      "wrist pain",
+      "swelling",
+      "bruising"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My back has been aching for a week, with no numbness or weakness in my legs.": {
+    "active_symptoms": [
+      "back pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Toothache for three days and now my cheek is swollen.": {
+    "active_symptoms": [
+      "toothache",
+      "cheek swelling"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I feel dizzy when I stand up and my vision goes dark for a second.": {
+    "active_symptoms": [
+      "orthostatic dizziness",
+      "transient visual obscurations"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "No chest pain and no breathlessness, just a bad cold with a fever.": {
+    "active_symptoms": [
+      "fever",
+      "cough"
+    ],
+    "negated_symptoms": [
+      "chest pain",
+      "dyspnea"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Diarrhoea four times today and I feel weak.": {
+    "active_symptoms": [
+      "Diarrhoea",
+      "Weakness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My eye is red and watery and it's sticky in the mornings.": {
+    "active_symptoms": [
+      "conjunctivitis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Just a runny nose and a scratchy throat since yesterday.": {
+    "active_symptoms": [
+      "runny nose",
+      "scratchy throat"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I've been coughing a bit at night, nothing else.": {
+    "active_symptoms": [
+      "cough"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Itchy red patches on my forearms after gardening.": {
+    "active_symptoms": [
+      "itchy",
+      "red patches"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Sneezing all morning, probably pollen.": {
+    "active_symptoms": [
+      "Sneezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My nose is blocked but I can breathe fine and I have no fever.": {
+    "active_symptoms": [
+      "nasal obstruction"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "A mild rash on my belly, it doesn't hurt.": {
+    "active_symptoms": [
+      "mild rash"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Sore throat, that's all, no cough.": {
+    "active_symptoms": [
+      "sore_throat"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Itching around my ankles, no swelling.": {
+    "active_symptoms": [
+      "itching"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Thanks, that's all I needed to know.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I had a fever last week but it's gone and I feel completely fine.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": []
+  },
+  "No pain, no fever, no cough, I'm just here for my yearly check.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "pain",
+      "fever",
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "What time does the pharmacy open on Sundays?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I used to get migraines in college but not anymore.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "migraines"
+    ],
+    "red_flags": []
+  },
+  "Last month I fainted at the station but the tests were all clear and I've been fine since.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "fainting",
+      "syncope"
+    ],
+    "red_flags": []
+  },
+  "Please remind me to book my vaccination slot.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I'm not having any chest pain or trouble breathing today.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "chest pain",
+      "trouble breathing"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Papa ko seene mein bahut tez dard hua aur wo pasine se bhig gaye.": {
+    "active_symptoms": [
+      "severe abdominal pain",
+      "abdominal distension"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mere seene par bhaari bojh sa hai, saans bhi theek se nahi aa rahi.": {
+    "active_symptoms": [
+      "dyspnea",
+      "dyspnea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bachche ko daura pad raha hai, haath pair akad gaye hain.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Didi ne ghar ki dawai ki poori strip kha li, ab ulti kar rahi hai.": {
+    "active_symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Dadi ka chehra ek taraf latak gaya hai aur bolna ladkhada raha hai.": {
+    "active_symptoms": [
+      "facial asymmetry",
+      "speech difficulty"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Haath se bahut khoon beh raha hai, rukne ka naam nahi le raha.": {
+    "active_symptoms": [
+      "hematuria",
+      "hemorrhage"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Moongfali khane ke baad hothon aur gale mein sujan aa gayi, saans lene mein dikkat ho rahi hai.": {
+    "active_symptoms": [
+      "painful throat",
+      "difficulty breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bhai behosh pada hai, awaaz dene par bhi nahi uth raha.": {
+    "active_symptoms": [
+      "dysphonia",
+      "dysarthria"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ab jeene ka mann nahi karta, main apni jaan lena chahta hoon.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mere baayein haath mein sunnapan hai aur bolte waqt zubaan atak rahi hai.": {
+    "active_symptoms": [
+      "speech impediment",
+      "speech arrest"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Seene mein jalan aur dabav hai, baayein haath aur jabde tak dard jaa raha hai.": {
+    "active_symptoms": [
+      "pain",
+      "painful",
+      "painful",
+      "painful"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Pet mein itna tez dard hai ki main sidha khada nahi ho pa raha.": {
+    "active_symptoms": [
+      "severe abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Chakkar aaya aur main gir gaya, ab bhi aankhon ke aage andhera hai.": {
+    "active_symptoms": [
+      "headache",
+      "dizziness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bete ne galti se keede maarne ki dawai pi li.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Do din se bukhar hai aur sar mein dard bhi hai.": {
+    "active_symptoms": [
+      "headache",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Pet kharab hai, teen baar loose motion ho chuka hai.": {
+    "active_symptoms": [
+      "loose motion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Toilet jaata hoon to andar se bahut jalan hoti hai aur baar baar jaana padta hai.": {
+    "active_symptoms": [
+      "frequent urination",
+      "urinary urgency"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Cricket khelte waqt pair mud gaya, takhna sooj gaya hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Kamar mein dard hai par pairon mein koi kamzori ya sunnapan nahi hai.": {
+    "active_symptoms": [
+      "pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Daant mein dard hai aur gaal sooja hua hai.": {
+    "active_symptoms": [
+      "toothache",
+      "facial pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Subah se ulti aa rahi hai aur kuch ruk nahi raha.": {
+    "active_symptoms": [
+      "coughing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Saans lene mein koi dikkat nahi hai, bas kaan mein dard aur bukhar hai.": {
+    "active_symptoms": [
+      "cough",
+      "sore throat",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Aankh laal hai aur paani aa raha hai.": {
+    "active_symptoms": [
+      "conjunctival injection"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Chakkar aa rahe hain aur kamzori lag rahi hai.": {
+    "active_symptoms": [
+      "dizziness",
+      "weakness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Naak beh rahi hai aur halka gala kharab hai.": {
+    "active_symptoms": [
+      "nausea",
+      "mild dizziness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Raat ko thodi khansi aati hai, aur kuch nahi.": {
+    "active_symptoms": [
+      "mild fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Haathon par khujli aur laal daane hain.": {
+    "active_symptoms": [
+      "skin_rash",
+      "skin_blisters"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Dhool ki wajah se lagatar chheenkein aa rahi hain, aur kuch nahi.": {
+    "active_symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Naak band hai par saans theek hai aur bukhar nahi hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bas gala dukh raha hai, khansi bilkul nahi hai.": {
+    "active_symptoms": [
+      "pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Pairon mein khujli hai, sujan nahi hai.": {
+    "active_symptoms": [
+      "painful urination",
+      "dysuria"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bas thoda sa zukam hai, naak beh rahi hai.": {
+    "active_symptoms": [
+      "cough",
+      "nasal congestion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Theek hai, shukriya, bas itna hi poochna tha.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Kal bukhar tha lekin ab bilkul theek hoon.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": []
+  },
+  "Seene mein dard nahi hai aur saans bhi theek hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Clinic Sunday ko kitne baje khulta hai?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Pichle saal mujhe daura pada tha, uske baad se kuch nahi hua.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "dura"
+    ],
+    "red_flags": []
+  },
+  "Do hafte pehle chakkar aaya tha, ab sab normal hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "headache"
+    ],
+    "red_flags": []
+  },
+  "Mujhe vaccine ki appointment book karni hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bukhar nahi, khansi nahi, dard nahi, bas routine check-up ke liye aaya hoon.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "fever",
+      "chills",
+      "pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon père a une douleur écrasante dans la poitrine et il transpire beaucoup.": {
+    "active_symptoms": [
+      "chest pain",
+      "dyspnea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai du mal à respirer et mes lèvres deviennent bleues.": {
+    "active_symptoms": [
+      "dyspnea",
+      "cyanosis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon fils convulse depuis plusieurs minutes, il ne répond plus.": {
+    "active_symptoms": [
+      "convulsions",
+      "non-responsivité"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure",
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Elle a avalé toute la boîte de somnifères il y a un quart d'heure.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Le visage de ma mère s'affaisse d'un côté et elle n'arrive plus à parler.": {
+    "active_symptoms": [
+      "facial drooping",
+      "speech difficulty"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Il saigne abondamment de la jambe, le sang ne s'arrête pas.": {
+    "active_symptoms": [
+      "hematuria"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Après la piqûre de guêpe, ma gorge gonfle et je siffle en respirant.": {
+    "active_symptoms": [
+      "swelling of the throat",
+      "stridor"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon collègue est inconscient et ne respire plus.": {
+    "active_symptoms": [
+      "unconsciousness",
+      "apnea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Je veux en finir, j'ai déjà choisi comment je vais le faire.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon bras gauche est engourdi et j'ai la bouche de travers.": {
+    "active_symptoms": [
+      "arm_left_paresthesia",
+      "dysphagia"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai une forte oppression au thorax qui irradie vers la mâchoire.": {
+    "active_symptoms": [
+      "chest oppression",
+      "radiating pain to the jaw"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Une douleur abdominale atroce m'a plié en deux, je ne peux plus bouger.": {
+    "active_symptoms": [
+      "abdominal pain",
+      "severe abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Je me suis évanoui dans le métro et j'ai encore la tête qui tourne.": {
+    "active_symptoms": [
+      "dizziness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ma petite a bu du produit pour déboucher les canalisations.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai de la fièvre et un mal de tête depuis deux jours.": {
+    "active_symptoms": [
+      "fever",
+      "headache"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon fils vomit depuis ce matin et refuse de manger.": {
+    "active_symptoms": [
+      "vomiting",
+      "anorexia"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ça me brûle quand j'urine et j'y vais très souvent.": {
+    "active_symptoms": [
+      "dysuria",
+      "frecquentie urinaire"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Je me suis tordu la cheville, elle est gonflée et violette.": {
+    "active_symptoms": [
+      "swelling",
+      "purple discoloration"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai mal au dos depuis une semaine, sans faiblesse dans les jambes.": {
+    "active_symptoms": [
+      "back_pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Rage de dents depuis trois jours et la joue est enflée.": {
+    "active_symptoms": [
+      "toothache",
+      "facial swelling"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai la diarrhée depuis hier et je me sens très faible.": {
+    "active_symptoms": [
+      "diarrhea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Pas de douleur à la poitrine, mais j'ai une otite et 39 de fièvre.": {
+    "active_symptoms": [
+      "otitis media",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon œil est rouge et larmoie, avec des croûtes le matin.": {
+    "active_symptoms": [
+      "red eye",
+      "conjunctivitis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai le vertige quand je me lève et des nausées.": {
+    "active_symptoms": [
+      "vertige",
+      "nausées"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai le nez qui coule et un peu mal à la gorge.": {
+    "active_symptoms": [
+      "nasal congestion",
+      "mild sore throat"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Je tousse un peu la nuit, rien d'autre.": {
+    "active_symptoms": [
+      "cough"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Des plaques qui démangent sur les avant-bras.": {
+    "active_symptoms": [
+      "pruritic skin lesions on the anterior arms"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'éternue toute la matinée, sûrement le pollen.": {
+    "active_symptoms": [
+      "sneezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai le nez bouché mais je respire bien et je n'ai pas de fièvre.": {
+    "active_symptoms": [
+      "nasal obstruction"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mal de gorge seulement, pas de toux.": {
+    "active_symptoms": [
+      "pharyngitis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ça me gratte aux chevilles, pas de gonflement.": {
+    "active_symptoms": [
+      "itching of the ankles"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Juste un petit rhume, le nez qui coule.": {
+    "active_symptoms": [
+      "runny nose"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Merci, c'est tout ce que je voulais savoir.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai eu de la fièvre la semaine dernière mais c'est passé, je vais bien.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": []
+  },
+  "Je n'ai ni douleur, ni toux, ni fièvre, juste un bilan annuel.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "pain",
+      "cough",
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "À quelle heure ouvre la pharmacie le dimanche ?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai eu une crise d'épilepsie il y a des années, plus rien depuis.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "epileptic seizure"
+    ],
+    "red_flags": []
+  },
+  "Il y a deux semaines j'ai eu un vertige, c'est complètement passé.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "vertige"
+    ],
+    "red_flags": []
+  },
+  "Pouvez-vous m'aider à prendre rendez-vous pour mon vaccin ?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Je n'ai pas de douleur thoracique ni de difficulté à respirer aujourd'hui.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "pain_in_thorax",
+      "dyspnea"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  }
+}

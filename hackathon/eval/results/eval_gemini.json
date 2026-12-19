@@ -1,0 +1,133 @@
+{
+  "name": "gemini",
+  "pipeline": false,
+  "n": 60,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 1.0,
+  "active_f1": 0.7083333333333334,
+  "negation_f1": 0.8,
+  "levels": {
+    "overall": {
+      "n": 60,
+      "accuracy": 0.9,
+      "macro_f1": 0.879493545183714,
+      "emergency_recall": 0.9629629629629629,
+      "under_triage_rate": 0.016666666666666666
+    },
+    "en": {
+      "n": 20,
+      "accuracy": 0.9,
+      "macro_f1": 0.8666666666666667,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 20,
+      "accuracy": 0.9,
+      "macro_f1": 0.8666666666666667,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 20,
+      "accuracy": 0.9,
+      "macro_f1": 0.8995798319327732,
+      "emergency_recall": 0.8888888888888888,
+      "under_triage_rate": 0.05
+    }
+  },
+  "misses": [
+    {
+      "text": "Not dizzy, no vomiting, only a mild rash on my neck.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "rash on neck"
+        ],
+        "negated_symptoms": [
+          "dizziness",
+          "vomiting"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My throat is scratchy but I'm not coughing.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "scratchy throat"
+        ],
+        "negated_symptoms": [
+          "cough"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Seene pe bhaari patthar jaisa lag raha hai, baayein haath mein bhi dard hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "chest heaviness",
+          "left arm pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ulti nahi hui, bas haath pe laal daane hain.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "skin rash on hands"
+        ],
+        "negated_symptoms": [
+          "vomiting"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pas de toux, pas de fièvre, juste la gorge qui gratte.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "scratchy throat"
+        ],
+        "negated_symptoms": [
+          "cough",
+          "fever"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je ne vomis pas, je n'ai pas de vertiges, seulement quelques boutons.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "skin rash"
+        ],
+        "negated_symptoms": [
+          "vomiting",
+          "dizziness"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

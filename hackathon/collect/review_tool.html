@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind review</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#1d1d1b; --muted:#6b6a64; --line:#dcdad2; --accent:#1f5c4d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:16px; }
+  .notice { background:#fff7e8; border:1px solid #ecd9b0; color:#8a4b08; border-radius:10px;
+    padding:10px 14px; font-size:14px; margin-bottom:16px; }
+  .bar { height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .bar > div { height:100%; width:0; background:var(--accent); transition:width .15s; }
+  .count { color:var(--muted); font-size:14px; margin:6px 0 14px; font-variant-numeric:tabular-nums; }
+  .text { font-size:22px; line-height:1.4; margin:8px 0 20px; overflow-wrap:anywhere; min-height:64px; }
+  .choices { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+  button { font:inherit; padding:12px 14px; border-radius:10px; cursor:pointer; text-align:left;
+    border:1px solid var(--line); background:#fff; color:var(--ink); }
+  button:hover:not(:disabled) { border-color:var(--accent); }
+  button.chosen { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  button:focus-visible, input:focus-visible { outline:3px solid #7fb5a6; outline-offset:2px; }
+  .k { display:inline-block; min-width:22px; text-align:center; margin-right:8px; border-radius:5px;
+    background:#efeee8; color:var(--ink); font-size:13px; padding:0 4px; }
+  .chosen .k { background:rgba(255,255,255,.25); color:#fff; }
+  .d { display:block; font-size:13px; color:var(--muted); margin-left:34px; }
+  .chosen .d { color:#e0efe9; }
+  .row { display:flex; gap:10px; margin-top:14px; flex-wrap:wrap; align-items:center; }
+  .spacer { flex:1; }
+  .small { font-size:13px; color:var(--muted); }
+  .hide { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Blind review</h1>
+  <p class="sub">Read each message and pick how urgent it is. You will not see anyone's label.</p>
+
+  <div class="notice">
+    Rate what the message describes right now, as a sensible non-expert would. This is
+    review by a non-clinician and will be described that way. Everything stays in this
+    browser; nothing is uploaded.
+  </div>
+
+  <div class="card" id="start">
+    <p>Choose the <code>review_set.jsonl</code> file.</p>
+    <input type="file" id="file" accept=".jsonl,.json,.txt">
+  </div>
+
+  <div class="card hide" id="work">
+    <div class="bar" aria-hidden="true"><div id="fill"></div></div>
+    <div class="count" id="count"></div>
+    <div class="text" id="text" aria-live="polite"></div>
+    <div class="choices">
+      <button data-v="emergency"><span class="k">1</span>Emergency<span class="d">Needs help right now (ambulance / casualty)</span></button>
+      <button data-v="urgent"><span class="k">2</span>Urgent<span class="d">Should see a doctor soon, today or tomorrow</span></button>
+      <button data-v="minor"><span class="k">3</span>Minor<span class="d">Mild, self-care or a routine visit</span></button>
+      <button data-v="none"><span class="k">4</span>No current problem<span class="d">Not a symptom, or already over, or denied</span></button>
+    </div>
+    <div class="row">
+      <button data-v="unsure"><span class="k">5</span>Not sure</button>
+      <button id="back">Back</button>
+      <span class="spacer"></span>
+      <button id="export">Download my ratings</button>
+    </div>
+    <p class="small">Keys 1 to 5 choose and move on. Backspace goes back. Progress is saved automatically.</p>
+  </div>
+</main>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  let rows = [], ratings = {}, pos = 0, storeKey = "";
+
+  function show() {
+    const done = Object.keys(ratings).length;
+    $("fill").style.width = (rows.length ? (done / rows.length) * 100 : 0) + "%";
+    if (pos >= rows.length) {
+      $("text").textContent = "All done. Press Download my ratings.";
+      $("count").textContent = done + " of " + rows.length + " rated";
+      document.querySelectorAll(".choices button, [data-v='unsure']").forEach((b) => (b.disabled = true));
+      return;
+    }
+    document.querySelectorAll(".choices button, [data-v='unsure']").forEach((b) => (b.disabled = false));
+    const row = rows[pos];
+    $("text").textContent = row.text;
+    $("count").textContent = "Message " + (pos + 1) + " of " + rows.length + " (" + done + " rated)";
+    document.querySelectorAll("[data-v]").forEach((b) =>
+      b.classList.toggle("chosen", ratings[row.id] === b.dataset.v));
+  }
+  function choose(v) {
+    if (pos >= rows.length) return;
+    ratings[rows[pos].id] = v;
+    localStorage.setItem(storeKey, JSON.stringify(ratings));
+    pos += 1;
+    show();
+  }
+  function startWith(name, text) {
+    rows = text.split(/\r?\n/).filter(Boolean).map((l) => JSON.parse(l));
+    // One shared store: ids are the same in every file, so ratings carry over between
+    // the full set and the no-French set. Older per-file saves are merged in.
+    storeKey = "blind-review:all";
+    ratings = {};
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k.startsWith("blind-review:")) continue;
+      try { Object.assign(ratings, JSON.parse(localStorage.getItem(k) || "{}")); } catch {}
+    }
+    localStorage.setItem(storeKey, JSON.stringify(ratings));
+    pos = rows.findIndex((r) => !(r.id in ratings));
+    if (pos < 0) pos = rows.length;
+    $("start").classList.add("hide");
+    $("work").classList.remove("hide");
+    show();
+  }
+
+  $("file").addEventListener("change", (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    const reader = new FileReader();
+    reader.onload = () => startWith(f.name, reader.result);
+    reader.readAsText(f, "utf-8");
+  });
+  document.querySelectorAll("[data-v]").forEach((b) => (b.onclick = () => choose(b.dataset.v)));
+  $("back").onclick = () => { if (pos > 0) { pos -= 1; show(); } };
+  $("export").onclick = () => {
+    const blob = new Blob([JSON.stringify(ratings, null, 1)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "my_ratings.json";
+    document.body.append(a); a.click(); a.remove();
+  };
+  document.addEventListener("keydown", (e) => {
+    if ($("work").classList.contains("hide") || e.target.tagName === "INPUT") return;
+    const map = { "1": "emergency", "2": "urgent", "3": "minor", "4": "none", "5": "unsure" };
+    if (map[e.key]) choose(map[e.key]);
+    else if (e.key === "Backspace" && pos > 0) { pos -= 1; show(); }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentence collector</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6a64;
+    --line: #dcdad2; --accent: #1f5c4d; --accent-ink: #ffffff; --warn: #8a4b08;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px; margin-bottom: 16px;
+  }
+  .notice {
+    background: #fff7e8; border: 1px solid #ecd9b0; color: var(--warn);
+    border-radius: 10px; padding: 10px 14px; font-size: 14px; margin-bottom: 16px;
+  }
+  .progress { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .bar { flex: 1; height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .bar > div { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+  .count { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 64px; text-align: right; }
+  .hint-label { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .hint {
+    font-size: 34px; font-weight: 650; margin: 2px 0 6px; color: var(--accent);
+    overflow-wrap: anywhere;
+  }
+  .hint-note { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  textarea {
+    width: 100%; min-height: 110px; resize: vertical; padding: 12px;
+    font: inherit; border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  }
+  textarea:focus-visible, button:focus-visible {
+    outline: 3px solid #7fb5a6; outline-offset: 2px;
+  }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+  button {
+    font: inherit; padding: 9px 16px; border-radius: 9px; cursor: pointer;
+    border: 1px solid var(--line); background: #fff; color: var(--ink);
+  }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button.danger { color: #a3261b; }
+  .spacer { flex: 1; }
+  .small { font-size: 13px; color: var(--muted); }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  ol { margin: 0; padding-left: 0; list-style: none; }
+  li {
+    display: flex; gap: 10px; align-items: flex-start; padding: 9px 0;
+    border-top: 1px solid var(--line);
+  }
+  li:first-child { border-top: 0; }
+  li .n { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 26px; }
+  li .t { flex: 1; overflow-wrap: anywhere; }
+  li button { padding: 3px 9px; font-size: 13px; }
+  .empty { color: var(--muted); }
+  .toast {
+    position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+    background: #1d1d1b; color: #fff; padding: 8px 16px; border-radius: 99px;
+    font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sentence collector</h1>
+  <p class="sub">One sentence at a time. The hint word is only a nudge to get variety.</p>
+
+  <div class="notice">
+    Write made-up messages only. Never use real names, phone numbers, addresses or a
+    real patient's details. Everything stays in this browser until you press Download.
+    The hint is <strong>never saved</strong>, and nothing is sent anywhere.
+  </div>
+
+  <div class="card">
+    <div class="progress">
+      <div class="bar" aria-hidden="true"><div id="fill"></div></div>
+      <div class="count" id="count">0 / 40</div>
+    </div>
+
+    <div class="hint-label">Hint word</div>
+    <div class="hint" id="hint" aria-live="polite">...</div>
+    <p class="hint-note">
+      Write how you would really type it in a chat, in your own spelling and slang. It does
+      not have to be about this word, and it can be a worry, a denial ("no X"), something
+      from the past, or someone else's problem. Short, messy and unpolished is good.
+    </p>
+
+    <label for="box" class="small">Your sentence</label>
+    <textarea id="box" placeholder="Type here..." autocomplete="off" spellcheck="false"></textarea>
+
+    <div class="row">
+      <button class="primary" id="save" disabled>Save and next</button>
+      <button id="skip">Skip this hint</button>
+      <span class="small">Ctrl + Enter saves</span>
+      <span class="spacer"></span>
+      <label class="small">Target
+        <input id="target" type="number" min="1" max="500" value="40" style="width:64px">
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Saved sentences (<span id="total">0</span>)</h2>
+    <ol id="list"></ol>
+    <p class="empty" id="empty">Nothing saved yet.</p>
+    <div class="row">
+      <button id="dl-jsonl" disabled>Download .jsonl</button>
+      <button id="dl-csv" disabled>Download .csv</button>
+      <span class="spacer"></span>
+      <button class="danger" id="clear" disabled>Clear all</button>
+    </div>
+    <p class="small">The file has one column, <code>text</code>. No hint, no label, no language.</p>
+  </div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+  // Broad spread of situations. These are shown and then forgotten: they are never stored.
+  const HINTS = [
+    "heart", "chest", "breathing", "asthma", "stroke", "speech", "face droop",
+    "fits", "fainting", "dizzy", "bleeding", "cut", "burn", "broken bone", "sprain",
+    "head injury", "poison", "overdose", "allergy", "bee sting", "swelling",
+    "fever", "cold", "cough", "sore throat", "ear", "eye", "tooth", "stomach",
+    "vomiting", "diarrhoea", "urine", "period", "pregnancy", "baby", "child",
+    "old parent", "sugar (diabetes)", "blood pressure", "headache", "back pain",
+    "skin rash", "itching", "sad / hopeless", "anxiety", "self-harm", "sleep",
+    "tired", "weight loss", "yesterday (past)", "all fine today", "says no to X",
+    "worried but fine", "not medical at all", "booking / timings", "thanks",
+    "friend collapsed", "someone not waking up", "wrong medicine", "snake / dog bite",
+    "heatstroke", "dehydration", "cancer worry", "after surgery",
+  ];
+  const KEY = "sentence-collector-v1";   // saved sentences only
+  const $ = (id) => document.getElementById(id);
+
+  let items = [];
+  let deck = [];
+  let current = "";
+
+  function load() {
+    try { items = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { items = []; }
+    if (!Array.isArray(items)) items = [];
+  }
+  function persist() { localStorage.setItem(KEY, JSON.stringify(items)); }
+
+  function randomInt(n) {
+    const a = new Uint32Array(1);
+    crypto.getRandomValues(a);
+    return a[0] % n;
+  }
+  function refillDeck() {
+    deck = HINTS.slice();
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = randomInt(i + 1);
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+  }
+  function nextHint() {
+    if (deck.length === 0) refillDeck();
+    current = deck.pop();
+    $("hint").textContent = current;
+  }
+
+  function toast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(() => t.classList.remove("show"), 1400);
+  }
+
+  function render() {
+    const target = Math.max(1, parseInt($("target").value, 10) || 40);
+    $("count").textContent = items.length + " / " + target;
+    $("fill").style.width = Math.min(100, (items.length / target) * 100) + "%";
+    $("total").textContent = items.length;
+    $("empty").style.display = items.length ? "none" : "block";
+    ["dl-jsonl", "dl-csv", "clear"].forEach((id) => { $(id).disabled = items.length === 0; });
+
+    const list = $("list");
+    list.textContent = "";
+    items.forEach((text, i) => {
+      const li = document.createElement("li");
+      const n = document.createElement("span"); n.className = "n"; n.textContent = i + 1;
+      const t = document.createElement("span"); t.className = "t"; t.textContent = text;
+      const b = document.createElement("button"); b.textContent = "Delete";
+      b.setAttribute("aria-label", "Delete sentence " + (i + 1));
+      b.onclick = () => { items.splice(i, 1); persist(); render(); };
+      li.append(n, t, b);
+      list.append(li);
+    });
+  }
+
+  function save() {
+    const text = $("box").value.replace(/\s+/g, " ").trim();
+    if (!text) return;
+    if (items.includes(text)) { toast("Already saved"); return; }
+    items.push(text);
+    persist();
+    $("box").value = "";
+    $("save").disabled = true;
+    render();
+    nextHint();
+    $("box").focus();
+    toast("Saved");
+  }
+
+  function download(name, mime, content) {
+    const blob = new Blob([content], { type: mime });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  function stamp() { return new Date().toISOString().slice(0, 10); }
+
+  $("box").addEventListener("input", () => {
+    $("save").disabled = !$("box").value.trim();
+  });
+  $("box").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); save(); }
+  });
+  $("save").onclick = save;
+  $("skip").onclick = () => { nextHint(); $("box").focus(); };
+  $("target").addEventListener("input", render);
+  $("dl-jsonl").onclick = () => download(
+    "my_sentences_" + stamp() + ".jsonl", "application/x-ndjson",
+    items.map((t) => JSON.stringify({ text: t })).join("\n") + "\n");
+  $("dl-csv").onclick = () => download(
+    "my_sentences_" + stamp() + ".csv", "text/csv",
+    "text\n" + items.map((t) => '"' + t.replace(/"/g, '""') + '"').join("\n") + "\n");
+  $("clear").onclick = () => {
+    if (confirm("Delete all " + items.length + " saved sentences from this browser?")) {
+      items = []; persist(); render();
+    }
+  };
+
+  load();
+  render();
+  refillDeck();
+  nextHint();
+  $("box").focus();
+</script>
+</body>
+</html>

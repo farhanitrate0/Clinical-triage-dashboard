@@ -1,0 +1,249 @@
+{
+  "name": "base-h3",
+  "pipeline": false,
+  "n": 41,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 0.0,
+  "active_f1": 0.15730337078651685,
+  "negation_f1": 1.0,
+  "levels": {
+    "overall": {
+      "n": 41,
+      "accuracy": 0.5609756097560976,
+      "macro_f1": 0.42320261437908496,
+      "emergency_recall": 0.5,
+      "under_triage_rate": 0.2926829268292683
+    },
+    "hi": {
+      "n": 41,
+      "accuracy": 0.5609756097560976,
+      "macro_f1": 0.42320261437908496,
+      "emergency_recall": 0.5,
+      "under_triage_rate": 0.2926829268292683
+    }
+  },
+  "misses": [
+    {
+      "text": "mein pet se hu aur doctor sahab zine se gir gayi",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe zeene ki icha khtm hogyi h doc sahab",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "itching"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe kal se bhukhar h pr ab sahi mehsus hora",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "fever"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine mungfali khali thi aur ab meire kaan suj rhe h",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "cough"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere kaan se koon behra h mein girhgya tha",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mera gala betha hua h meine thandi icecream khali thi",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe zukhan aur jaada hora h 3 din se chlra h y",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere dast chuth gye h meine tez mirch ka khana khaya tha",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine 3 bar ki dawa 1 bar mein leli aur ab chakkar are h",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "headache",
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine chuha marne wali dawa khali aur ab behoshi ari h",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "behavioral change"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine kaaju kha lie the aur mujhe uske bd se khujli shuru hogyi",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nausea",
+          "vomiting"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe kuttene kaat lia pr wo mera paltu kutta h",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mera friend girgya he ate somethinig and fell down ab ky kre",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "are sir wo yaha behos padha hua h and isnt waking up",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "waking_up"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "kal meine dawa khayui thi pet dard ki",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mera dil bhot zor se beat krra h i need someone",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "chest pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere khujli hone lagi h aur bhot zyada khujane ka man hora h",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mera haddi tutgya i was playing and i fell off",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

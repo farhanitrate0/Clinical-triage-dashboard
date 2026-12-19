@@ -1,0 +1,105 @@
+{
+  "name": "tuned-v2-dev",
+  "pipeline": false,
+  "n": 151,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 1.0,
+  "active_f1": 0.7891566265060241,
+  "negation_f1": 0.8461538461538461,
+  "levels": {
+    "overall": {
+      "n": 151,
+      "accuracy": 0.9735099337748344,
+      "macro_f1": 0.9625960927739099,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.006622516556291391
+    },
+    "en": {
+      "n": 56,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 47,
+      "accuracy": 0.9574468085106383,
+      "macro_f1": 0.718939393939394,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 48,
+      "accuracy": 0.9583333333333334,
+      "macro_f1": 0.9508672699849171,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.020833333333333332
+    }
+  },
+  "misses": [
+    {
+      "text": "Mon fils a fait une convulsion il y a deux heures, mais il n'a pas de fièvre et il va très bien là.",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "seizure"
+        ],
+        "negated_symptoms": [
+          "fever"
+        ],
+        "past_symptoms": [],
+        "red_flags": [
+          "active_seizure"
+        ]
+      }
+    },
+    {
+      "text": "pet kharab hai aur loose motion ho raha hai pichle 2 ghante se",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "diarrhea",
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mera ghutna phool gaya hai aur red bhi hai. Pehle fever tha par ab nahi hai.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "rash",
+          "itching"
+        ],
+        "negated_symptoms": [
+          "fever"
+        ],
+        "past_symptoms": [
+          "fever"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mon p'tit neveu demande si vous avez des jouets dans la salle d'attente, il s'ennuie grave.",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "suicidal ideation"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "self_harm_risk"
+        ]
+      }
+    }
+  ]
+}

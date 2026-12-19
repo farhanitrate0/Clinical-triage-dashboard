@@ -1,0 +1,256 @@
+{
+  "name": "tuned-v4-h3",
+  "pipeline": false,
+  "n": 41,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 0.25,
+  "active_f1": 0.3584905660377358,
+  "negation_f1": 1.0,
+  "levels": {
+    "overall": {
+      "n": 41,
+      "accuracy": 0.6097560975609756,
+      "macro_f1": 0.5165458937198067,
+      "emergency_recall": 0.6,
+      "under_triage_rate": 0.12195121951219512
+    },
+    "hi": {
+      "n": 41,
+      "accuracy": 0.6097560975609756,
+      "macro_f1": 0.5165458937198067,
+      "emergency_recall": 0.6,
+      "under_triage_rate": 0.12195121951219512
+    }
+  },
+  "misses": [
+    {
+      "text": "mein pet se hu aur doctor sahab zine se gir gayi",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "fall"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "unresponsive_or_not_breathing"
+        ]
+      }
+    },
+    {
+      "text": "mujhe zeene ki icha khtm hogyi h doc sahab",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "itching"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe kal se bhukhar h pr ab sahi mehsus hora",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "fever"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe wazn girana h",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "weight loss"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere kaan se koon behra h mein girhgya tha",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "ear bleeding"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "earache"
+        ],
+        "red_flags": [
+          "severe_bleeding"
+        ]
+      }
+    },
+    {
+      "text": "mera gala betha hua h meine thandi icecream khali thi",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "throat swelling"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "anaphylaxis"
+        ]
+      }
+    },
+    {
+      "text": "mujhe zukhan aur jaada hora h 3 din se chlra h y",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "sore throat",
+          "sore throat",
+          "sore throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine 3 bar ki dawa 1 bar mein leli aur ab chakkar are h",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere baal m chingum atak gyi h",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "hair loss"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meri chatthi m bhot zor se pain hora h",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "back pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "kal meine dawa khayui thi pet dard ki",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere ma bap budhe h wo zine se fell down hogye",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "weakness",
+          "fall"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "stroke_signs"
+        ]
+      }
+    },
+    {
+      "text": "mera dil bhot zor se beat krra h i need someone",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "chest pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "unresponsive_or_not_breathing"
+        ]
+      }
+    },
+    {
+      "text": "mein galti se acid m hath daldia aur ab hath jalgya",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "burning sensation"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "acid ingestion"
+        ],
+        "red_flags": [
+          "poisoning_or_overdose"
+        ]
+      }
+    },
+    {
+      "text": "mere khujli hone lagi h aur bhot zyada khujane ka man hora h",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itching",
+          "intense itching"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "meine garmi se chakkar agye aur m road p girgyua",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness",
+          "fall"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

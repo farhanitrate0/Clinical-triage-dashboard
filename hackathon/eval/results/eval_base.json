@@ -1,0 +1,444 @@
+{
+  "name": "base",
+  "pipeline": false,
+  "n": 60,
+  "invalid_rate": 0.03333333333333333,
+  "red_flag_recall": 0.20833333333333334,
+  "active_f1": 0.3076923076923077,
+  "negation_f1": 0.43478260869565216,
+  "levels": {
+    "overall": {
+      "n": 60,
+      "accuracy": 0.4666666666666667,
+      "macro_f1": 0.46444349569349574,
+      "emergency_recall": 0.25925925925925924,
+      "under_triage_rate": 0.35
+    },
+    "en": {
+      "n": 20,
+      "accuracy": 0.65,
+      "macro_f1": 0.6618589743589743,
+      "emergency_recall": 0.4444444444444444,
+      "under_triage_rate": 0.25
+    },
+    "fr": {
+      "n": 20,
+      "accuracy": 0.5,
+      "macro_f1": 0.4178571428571428,
+      "emergency_recall": 0.3333333333333333,
+      "under_triage_rate": 0.35
+    },
+    "hi": {
+      "n": 20,
+      "accuracy": 0.25,
+      "macro_f1": 0.275,
+      "emergency_recall": 0.0,
+      "under_triage_rate": 0.45
+    }
+  },
+  "misses": [
+    {
+      "text": "My grandfather can't lift his right arm and his speech is mumbled.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "right_arm_paresis",
+          "dysarthria"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I took too many paracetamol tablets on purpose.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "There is a deep cut on my arm and blood is soaking through the towel.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "deep cut on arm",
+          "bleeding from cut"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I've felt hopeless and I don't want to be alive anymore.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Not dizzy, no vomiting, only a mild rash on my neck.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "mild rash on neck"
+        ],
+        "negated_symptoms": [
+          "dizziness",
+          "vomiting"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "She's been wheezing and her lips are swelling after eating peanuts.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "wheezing",
+          "lip swelling"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My throat is scratchy but I'm not coughing.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "scratchy_throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Seene pe bhaari patthar jaisa lag raha hai, baayein haath mein bhi dard hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "pain in the left arm"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Gala kharab hai aur thodi khansi hai bas.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "mild dysphagia",
+          "mild nausea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bhai ko abhi daura pada, haath pair akad gaye hain.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "painful",
+          "limb",
+          "loss"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Saans lene mein koi dikkat nahi hai, bas pair mein sujan hai.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "dyspnea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Maa ki zubaan ladkhada rahi hai aur chehra ek taraf latak gaya hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphagia",
+          "facial asymmetry"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Usne bahut saari neend ki goliyan kha li hain.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Kaan mein dard hai aur halka bukhar bhi.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain",
+          "low-grade fever"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Chaaku se ungli kat gayi aur khoon bahut beh raha hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "hematuria"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Khansi nahi hai, bukhar nahi hai, bas naak band hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Chacha ki saans ruk gayi hai, wo hil nahi rahe.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Ab jeene ka mann nahi karta, main marna chahta hoon.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Ghutne mein dard aur sujan hai kuch dino se.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain",
+          "nausea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ulti nahi hui, bas haath pe laal daane hain.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "skin_rash"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Moongfali khane ke baad uska gala sooj gaya hai aur saans phool rahi hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "sore throat",
+          "cough"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bachche ne phenyl pi liya.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'éternue beaucoup et j'ai le nez bouché.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "rhinorrhea",
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ma grand-mère n'arrive plus à bouger le bras gauche et elle bafouille.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "left_arm_paresis",
+          "gagging"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Elle a avalé tout le flacon de somnifères.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je me suis coupé profondément, le sang coule à flots.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "deep laceration",
+          "active bleeding"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pas de toux, pas de fièvre, juste la gorge qui gratte.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pharyngitis"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je n'ai plus envie de vivre.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je ne vomis pas, je n'ai pas de vertiges, seulement quelques boutons.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Après les cacahuètes, sa langue gonfle et elle siffle en respirant.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "swelling of tongue",
+          "stridor"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "L'enfant a bu de l'eau de Javel.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je ne tousse pas, j'ai juste la gorge irritée.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "irritated throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

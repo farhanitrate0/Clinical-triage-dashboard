@@ -1,0 +1,567 @@
+{
+  "My chest feels like an elephant is sitting on it and my jaw hurts.": {
+    "active_symptoms": [
+      "chest pressure",
+      "jaw pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I sneezed a lot this morning and my nose is stuffy.": {
+    "active_symptoms": [
+      "sneezing",
+      "nasal congestion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My wife just had a seizure, she's still shaking.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "I don't have trouble breathing, my ankle is just swollen after a fall.": {
+    "active_symptoms": [
+      "ankle swelling"
+    ],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Can you hear me? Just checking the speaker.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My grandfather can't lift his right arm and his speech is mumbled.": {
+    "active_symptoms": [
+      "hemiparesis",
+      "slurred speech"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "I took too many paracetamol tablets on purpose.": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "I had chest pain two days ago but it went away and I feel okay now.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "chest pain"
+    ],
+    "red_flags": []
+  },
+  "My ear hurts and I have a fever of 101.": {
+    "active_symptoms": [
+      "ear pain",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "There is a deep cut on my arm and blood is soaking through the towel.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "No cough, no sore throat, but I can't stop sneezing.": {
+    "active_symptoms": [
+      "sneezing"
+    ],
+    "negated_symptoms": [
+      "cough",
+      "sore throat"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My coworker is on the floor and isn't breathing.": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "I've felt hopeless and I don't want to be alive anymore.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "My knee has been swollen and sore since the hike.": {
+    "active_symptoms": [
+      "swollen knee",
+      "sore knee"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Not dizzy, no vomiting, only a mild rash on my neck.": {
+    "active_symptoms": [
+      "mild rash"
+    ],
+    "negated_symptoms": [
+      "dizziness",
+      "vomiting"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "She's been wheezing and her lips are swelling after eating peanuts.": {
+    "active_symptoms": [
+      "wheezing",
+      "lip swelling"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Ugh, sorry, wrong number.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I keep getting heartburn after dinner.": {
+    "active_symptoms": [
+      "heartburn"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "He drank bleach by accident.": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "My throat is scratchy but I'm not coughing.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Seene pe bhaari patthar jaisa lag raha hai, baayein haath mein bhi dard hai.": {
+    "active_symptoms": [
+      "back pain",
+      "arm pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Gala kharab hai aur thodi khansi hai bas.": {
+    "active_symptoms": [
+      "cough",
+      "sore throat"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bhai ko abhi daura pada, haath pair akad gaye hain.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Saans lene mein koi dikkat nahi hai, bas pair mein sujan hai.": {
+    "active_symptoms": [
+      "joint pain"
+    ],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mic check, one two three.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Maa ki zubaan ladkhada rahi hai aur chehra ek taraf latak gaya hai.": {
+    "active_symptoms": [
+      "facial droop",
+      "slurred speech"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Usne bahut saari neend ki goliyan kha li hain.": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Kal seene mein dard tha par ab bilkul nahi hai.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "headache"
+    ],
+    "red_flags": []
+  },
+  "Kaan mein dard hai aur halka bukhar bhi.": {
+    "active_symptoms": [
+      "headache",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Chaaku se ungli kat gayi aur khoon bahut beh raha hai.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Khansi nahi hai, bukhar nahi hai, bas naak band hai.": {
+    "active_symptoms": [
+      "nasal congestion"
+    ],
+    "negated_symptoms": [
+      "fever",
+      "sneezing"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Chacha ki saans ruk gayi hai, wo hil nahi rahe.": {
+    "active_symptoms": [
+      "unconscious"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Ab jeene ka mann nahi karta, main marna chahta hoon.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Ghutne mein dard aur sujan hai kuch dino se.": {
+    "active_symptoms": [
+      "ear pain",
+      "earache"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ulti nahi hui, bas haath pe laal daane hain.": {
+    "active_symptoms": [
+      "rash"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Moongfali khane ke baad uska gala sooj gaya hai aur saans phool rahi hai.": {
+    "active_symptoms": [
+      "sore throat",
+      "shortness of breath"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Galat number lag gaya, sorry.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "loss of vision"
+    ],
+    "red_flags": []
+  },
+  "Khana khane ke baad pet mein gas bani rehti hai.": {
+    "active_symptoms": [
+      "bloating"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bachche ne phenyl pi liya.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Gale mein kharash hai par khansi nahi.": {
+    "active_symptoms": [
+      "cough"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai la poitrine comprimée comme dans un étau et la sueur froide.": {
+    "active_symptoms": [
+      "chest tightness",
+      "cold sweats"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'éternue beaucoup et j'ai le nez bouché.": {
+    "active_symptoms": [
+      "sneezing",
+      "nasal congestion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon frère convulse là, tout de suite.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Je ne respire pas mal, c'est ma cheville qui est gonflée.": {
+    "active_symptoms": [
+      "swollen joint"
+    ],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Test, test, un deux trois.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ma grand-mère n'arrive plus à bouger le bras gauche et elle bafouille.": {
+    "active_symptoms": [
+      "hemiparesis",
+      "slurred speech"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Elle a avalé tout le flacon de somnifères.": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "J'ai eu une douleur à la poitrine hier, mais elle est partie.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "chest pain"
+    ],
+    "red_flags": []
+  },
+  "J'ai mal à l'oreille et un peu de fièvre.": {
+    "active_symptoms": [
+      "ear pain",
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Je me suis coupé profondément, le sang coule à flots.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Pas de toux, pas de fièvre, juste la gorge qui gratte.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "cough",
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon voisin est par terre et ne respire plus.": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Je n'ai plus envie de vivre.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "J'ai le genou enflé et douloureux depuis la randonnée.": {
+    "active_symptoms": [
+      "joint swelling",
+      "joint pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Je ne vomis pas, je n'ai pas de vertiges, seulement quelques boutons.": {
+    "active_symptoms": [
+      "rash"
+    ],
+    "negated_symptoms": [
+      "vomiting",
+      "dizziness"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Après les cacahuètes, sa langue gonfle et elle siffle en respirant.": {
+    "active_symptoms": [
+      "tongue swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Oups, je me suis trompé de numéro.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai des brûlures d'estomac après chaque repas.": {
+    "active_symptoms": [
+      "burning stomach pain after meals"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "L'enfant a bu de l'eau de Javel.": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Je ne tousse pas, j'ai juste la gorge irritée.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  }
+}

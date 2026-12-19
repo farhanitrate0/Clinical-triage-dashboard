@@ -1,0 +1,1545 @@
+{
+  "Mummy ka left side ka hath-pair bilkul kaam nahi kar raha aur bolte waqt zubaan ladkhada rahi hai. Urgent help chahiye.": {
+    "active_symptoms": [
+      "facial drooping",
+      "slurred speech"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Je m'inquiète, je vois que ma joue droite est tombante devant le miroir. Je ne parle pas mal, mais c'est bizarre.": {
+    "active_symptoms": [
+      "facial drooping"
+    ],
+    "negated_symptoms": [
+      "slurred speech"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "namaste doctor please help kare mere throat mein swelling hai aur wheezing ho rahi hai abhi kuch khaya tha uske baad se aisa ho raha hai": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Subah se bukhar tha par abhi dore pad rahe hain. Please doctor, convulsions ruk nahi rahe.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "mera bhai subah se aisa hi hai na bol raha hai na saans le raha hai please doctor sahib jaldi dekhiye": {
+    "active_symptoms": [
+      "unconsciousness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "i just walked into the living room and found my roommate unconscious and not breathing send help fast": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Quick! Someone is seizin in the aisle of the store, they need urgent medical attention!": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "droopy face and slurring words happened suddenly just now while we were eating lunch": {
+    "active_symptoms": [
+      "facial drooping",
+      "slurred speech"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "seizure happening right now floor shaking body jerking help emergency": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Subah se bas yahi khayal aa rahe hain ki khud ko nuksan pahunchau. Sar dard nahi kar raha hai bas dil tut gaya hai.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [
+      "headache"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Dude is having a grand mal, he's just thrashing around on the floor and won't wake up!": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Bonjour, mon visage est tout de travers et je ne parle pas bien, mais je n'ai pas de faiblesse dans les bras.": {
+    "active_symptoms": [
+      "facial droop",
+      "slurred speech"
+    ],
+    "negated_symptoms": [
+      "arm weakness"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Dispatch this is an emergency my sister is having convulsions since this morning.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Pls help, mera beta bed par gira pada hai, hosh nahi hai bilkul aur breathe nahi kar raha. Urgent help needed.": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Mujhe bahut jor se cut laga hai aur khoon rukh nahi raha, please help me urgently.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "I think I just downed a whole bottle of my sleep meds, I feel super nauseous but I haven't thrown up yet. Help!": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [
+      "vomiting"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "bee sting ke baad se gale mein sujan hai aur wheezing ho rahi hai bahut panic ho raha hai": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "je ne peux plus continuer ma vie est devenue insupportable il faut que je parte je vais m'ouvrir les veines": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "no breath and completely unresponsive need ambulance now": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "I believe I am having an allergic reaction to medication, my tounge is very swolen and thick.": {
+    "active_symptoms": [
+      "tongue swelling",
+      "throat swelling"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "My tongue has swollen up so much after that snack and I'm wheezing. There is no chest pain, but I am very scared.": {
+    "active_symptoms": [
+      "tongue swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "chest pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Bhai, chaku lag gaya hai aur khoon itna beh raha hai ki rukne ka naam nahi le raha. Kya karein?": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "subah se bas yahi soch raha hoon ki khud ko nuksan pahuncha doon aur kuch nahi chahiye": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "For the past three days my arm has felt heavy and weak. The headache I had earlier is gone, but the weakness is still there.": {
+    "active_symptoms": [
+      "arm weakness",
+      "arm heaviness"
+    ],
+    "negated_symptoms": [
+      "headache"
+    ],
+    "past_symptoms": [
+      "headache"
+    ],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "my speech has been slurred for three days and my right leg is weak no drooping though": {
+    "active_symptoms": [
+      "slurred speech",
+      "unilateral leg weakness"
+    ],
+    "negated_symptoms": [
+      "facial drooping"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "I just cannot take it anymore and I have been planning to end my life since this morning.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Bahut ganda feeling aa raha hai, soch raha hu ki khud ko hurt kar lu. Please kuch bataiye.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Calling from the lobby. There is a man here who is unconscious and appears to be in respiratory arrest. Emergency!": {
+    "active_symptoms": [
+      "unconscious",
+      "respiratory arrest"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Bhai, main thak gaya hoon. Aaj raat main khatam ho jaunga. Ghabrahat ya nausea feel nahi ho raha, bas ye decision le liya hai.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [
+      "nausea",
+      "dizziness"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "J'ai pas de démangeaisons mais ça siffle trop quand je respire la. Je panique.": {
+    "active_symptoms": [
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "itching"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "I cut my leg badly and it just won't stop bleeding, I'm soaking through the bandages.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Mon père est tombé, il est inconscient et ne respire plus du tout. C'est urgent.": {
+    "active_symptoms": [
+      "unconscious",
+      "apnea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "J'ai envie de tout arrêter, je ne veux plus vivre.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Pls help, mom ko convulsions aa rahe hain abhi. Chest mein pain bilkul nahi hai unhe.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [
+      "chest pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Franchement ça va pas, j'ai la langue gonflée et je siffle en respirant, et je n'ai pas mal à la poitrine.": {
+    "active_symptoms": [
+      "tongue swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "chest pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "my son is having trouble walking because his right leg is weak and his mouth is drooping but he is still talking fine": {
+    "active_symptoms": [
+      "hemiparesis",
+      "facial drooping"
+    ],
+    "negated_symptoms": [
+      "slurred speech"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "No chest pain, but I am intent on self harm. Please help me.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [
+      "chest pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "My speech is all slurred and my right leg feels super weak but my face looks fine.": {
+    "active_symptoms": [
+      "slurred speech",
+      "unilateral leg weakness"
+    ],
+    "negated_symptoms": [
+      "facial drooping"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Since eating that curry an hour ago, my tongue has swollen massive. I am wheezing badly but not coughing.": {
+    "active_symptoms": [
+      "tongue swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "coughing"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Help my kid is having bad convulisions right now! help us!": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Help, I took the whole bottle of tylenol. Im scared.": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "My throat is swelling again after the itching stopped yesterday. Now I am wheezing and have no vomiting.": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "vomiting"
+    ],
+    "past_symptoms": [
+      "itching"
+    ],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Pote, mon oeil droit tombe, je ne comprends pas ce qui m'arrive.": {
+    "active_symptoms": [
+      "vision loss"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "S'il vous plaît, ma fille convulse violemment. Elle avait mal à la tête ce matin mais ce n'est plus le cas.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "headache"
+    ],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Shit, room mate ko fitting aa rahi hai, pura body tight hai aur hil raha hai. Ambulance send karo!": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "My finger was sliced open and the blood is pouring out nonstop. I am not having any shortness of breath.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "I was stung by a bee ten minutes ago and now my tongue and throat are swelling up. I'm also wheezing quite badly, but I don't have a fever.": {
+    "active_symptoms": [
+      "throat swelling",
+      "tongue swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Please help, mere dad breathe nahi kar rahe aur hosh bhi nahi hai. Jaldi aaiye.": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Je n'arrive plus à parler correctement et ma main droite ne répond plus du tout. Pas de problème au visage.": {
+    "active_symptoms": [
+      "slurred speech",
+      "unilateral limb weakness"
+    ],
+    "negated_symptoms": [
+      "facial drooping"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "Mon petit garçon fait une crise là. Il n'a plus de fièvre depuis hier, je ne comprends pas.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "teen din pehle medicine ka overdose liya tha par abhi phir se bahut saari tablets kha li hain aur pet mein jalan hai": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "poisoning"
+    ],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Doctor sahab, meri beti ne pta nahi kaunsi dawa ki strip khatam kar di hai. Mujhe darr lag raha hai.": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "A l'aide, ma fille est en train de convulser sur le lit, elle ne peut plus me parler.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "urgences svp ma gorge gonfle et je fais des bruits de sifflement en inspirant je n'ai pas de douleurs au ventre non plus": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "abdominal pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "La dame a la gorge qui gonfle et elle siffle énormément. Elle ne tousse pas, mais elle a très peur.": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "I have thoughts of hurting myself please help me i am scared of what i might do.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Sirf dore pad rahe hain, bukhar nahi hai. Please kuch kijiye, she is shaking badly.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Ma soeur ne mange plus, elle ne dort plus et elle dit qu'elle veut mettre fin à ses jours.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Namaste, mujhe lagta hai allergic reaction hua hai, gala bahut suja hua hai par mujhe koi cough nahi hai. Kya karun?": {
+    "active_symptoms": [
+      "throat swelling"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "I think I am having a severe reaction. My throat is closing up and I am wheezing. No fever though. Please send help.": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Urgence, j'ai une personne qui ne respire pas et ne réagit plus. Elle n'a pas de saignements.": {
+    "active_symptoms": [
+      "unresponsive",
+      "not breathing"
+    ],
+    "negated_symptoms": [
+      "bleeding"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Bonjour, je m'appelle Sophie. J'ai une blessure qui saigne énormément et ça ne s'arrête pas. Je n'ai pas de fièvre, mais aidez-moi.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Bonjour docteur, je crois que j'ai pris une dose toxique de médicaments, il faut faire quoi ?": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Ça fait trois jours que j'ai envie de mourir. Je ne peux pas continuer comme ça.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Help me, uncle ko abhi uncontrollably shake kar rahe hain, he is not responding.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "saignement important qui ne veut pas stopper aidez moi svp": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "I just want to end it all. I don't have a fever or anything, just really hopeless.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Hello, mera dost abhi floor pe gir ke convulse kar raha hai. Use ulti wagera nahi ho rahi bas ye jhatke aa rahe hain.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [
+      "vomiting"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Allo, mon pote est tombé, il est inconscient et ne respire pas du tout, c'est grave !!": {
+    "active_symptoms": [
+      "unconscious",
+      "not breathing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Khansi nahi hai par main jeena nahi chahta ab. Pls help, I want to hurt myself.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [
+      "nausea"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Aidez-nous, mon fils a la gorge qui gonfle et il siffle en respirant après avoir mangé des arachides !": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "urgence svp ma blessure saigne en continue rien ne l'arrete": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Good afternoon, I am writing to you because I am feeling overwhelmed and have thoughts of harming myself.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Je ne veux plus vivre, c'est trop dur pour moi en ce moment.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Good afternoon, I am experiencing sudden throat swelling and audible wheezing following a suspected food allergy exposure. Kindly advise on immediate actions.": {
+    "active_symptoms": [
+      "throat swelling",
+      "wheezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "Il y a du sang partout, ça ne finit pas. J'ai pas mal au ventre, juste cette plaie qui pisse. Besoin d'aide immédiate.": {
+    "active_symptoms": [
+      "severe bleeding"
+    ],
+    "negated_symptoms": [
+      "abdominal pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "Meri mummy ne bahut saari sleeping pills kha li hain, wo hosh mein nahi hain bilkul. Urgent help chahiye.": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Grandpa passed out, hes blue in the face and not breathing, I dont know what to do!": {
+    "active_symptoms": [
+      "unconsciousness",
+      "cyanosis",
+      "apnea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "Help! My husband took a bunch of antidepressant pills and he's not acting right. We need an ambulance.": {
+    "active_symptoms": [
+      "poisoning"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "Everything feels pointless. I’ve reached my limit and I’m going to harm myself today. I don't know what to do anymore.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Je viens de manger des pilules par accident, je vomis beaucoup. Je n'ai pas de fièvre en tout cas.": {
+    "active_symptoms": [
+      "ingestion of toxic substance"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "im done with everything i just need it to stop i dont want to be alive anymore": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Aidez-moi, il est en train de convulser sur le canapé depuis ce matin, c'est horrible !": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Having chest pain and shortness of breath for two hours. Need help.": {
+    "active_symptoms": [
+      "chest pain",
+      "shortness of breath"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "ça me serre grave au thorax là c'est horrible": {
+    "active_symptoms": [
+      "chest tightness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "impossible de prendre une grande inspiration. je n'ai pas de sensation de serrage par contre.": {
+    "active_symptoms": [
+      "dyspnea"
+    ],
+    "negated_symptoms": [
+      "chest tightness"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mere bhai ko bohot tez chest pain ho raha hai, par use fever nahi hai. Please help!": {
+    "active_symptoms": [
+      "chest pain"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My chest pain is back. It happened twice last week but now it won't go away.": {
+    "active_symptoms": [
+      "chest pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "chest pain"
+    ],
+    "red_flags": []
+  },
+  "Je suis grave bouché du nez, je n'ai pas mal au coeur ni à la poitrine hein.": {
+    "active_symptoms": [
+      "nasal congestion"
+    ],
+    "negated_symptoms": [
+      "chest pain",
+      "heart pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "c'est vraiment bouché au niveau du nez docteur je ne suffoque pas par contre.": {
+    "active_symptoms": [
+      "nasal congestion"
+    ],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'ai super mal à la gorge depuis ce matin mais je n'ai pas de douleurs à la poitrine.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "chest pain"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "bhai bahut khasi aa rahi hai par breath lene mein koi problem nai hai bas cough hi hai": {
+    "active_symptoms": [
+      "cough"
+    ],
+    "negated_symptoms": [
+      "dyspnea"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "J'éternue sans arrêt depuis deux jours. Je ne suis pas essoufflé et je n'ai pas d'hémorragie.": {
+    "active_symptoms": [
+      "sneezing"
+    ],
+    "negated_symptoms": [
+      "shortness of breath",
+      "bleeding"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Good morning, I noticed a itchy rash on my arm this morning. I am not bleeding at all, but I am worried about this.": {
+    "active_symptoms": [
+      "rash"
+    ],
+    "negated_symptoms": [
+      "bleeding"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Hello I have been sneezing quite a bit since I woke up. I have no chest pain or difficulty breathing and I am definitely not bleeding.": {
+    "active_symptoms": [
+      "sneezing"
+    ],
+    "negated_symptoms": [
+      "chest pain",
+      "dyspnea",
+      "bleeding"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Kal se runny nose hai. Koi bleeding wagera nahi ho rahi hai.": {
+    "active_symptoms": [
+      "runny nose"
+    ],
+    "negated_symptoms": [
+      "bleeding"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "il a vomi partout il y a peu mais la ca va il ne vomit pas du tout maintenant": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "vomiting"
+    ],
+    "red_flags": []
+  },
+  "I accidentally took double my dose this morning and felt really ill, but that has passed. I am not feeling nausea anymore.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "nausea"
+    ],
+    "past_symptoms": [
+      "poisoning"
+    ],
+    "red_flags": []
+  },
+  "My face was drooping for a bit before, but it's sorted itself out. No sickness, just tired.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "nausea"
+    ],
+    "past_symptoms": [
+      "facial drooping"
+    ],
+    "red_flags": []
+  },
+  "I coughed up a lot of blood earlier, although it has stopped completely. I do not have a cough right now.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [
+      "severe bleeding"
+    ],
+    "red_flags": []
+  },
+  "doctor mere bete ko mirgi ka daura pada tha abhi thodi der pehle par ab woh sahi se baat kar raha hai koi emergency hai kya": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "seizure"
+    ],
+    "red_flags": []
+  },
+  "Mujhe subah saans lene mein bohot takleef ho rahi thi, it was scary. Thankfully, ab breathing normal hai. Should I visit?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "shortness of breath"
+    ],
+    "red_flags": []
+  },
+  "Y'a eu une convulsion il y a une heure, mais c'est bon, il n'a pas mal à la tête.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "headache"
+    ],
+    "past_symptoms": [
+      "seizure"
+    ],
+    "red_flags": []
+  },
+  "Mon fils a fait une convulsion il y a deux heures, mais il n'a pas de fièvre et il va très bien là.": {
+    "active_symptoms": [
+      "seizure"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": [
+      "active_seizure"
+    ]
+  },
+  "Had sharp chest pain for ten mins. It stopped. I can breath just fine now.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "shortness of breath"
+    ],
+    "past_symptoms": [
+      "chest pain"
+    ],
+    "red_flags": []
+  },
+  "Pet mein itna dard tha ki seh nahi paa raha tha, just an hour ago. Magar abhi koi pain nahi hai, everything is perfectly fine. Typos ke liye sorry.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "severe pain"
+    ],
+    "red_flags": []
+  },
+  "had some really sharp chest pain this morning it went away after an hour i feel totally fine currently.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "chest pain"
+    ],
+    "red_flags": []
+  },
+  "J'ai vomi énormément il y a une heure, c'est fini. Je n'ai pas de nausées.": {
+    "active_symptoms": [],
+    "negated_symptoms": [
+      "nausea"
+    ],
+    "past_symptoms": [
+      "vomiting"
+    ],
+    "red_flags": []
+  },
+  "Just calling to report that I had a temporary loss of vision in my right eye earlier this morning but my sight is back to normal now.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "temporary loss of vision in right eye"
+    ],
+    "red_flags": []
+  },
+  "Doctor ji, mere haath mein kal bahut khujli ho rahi thi, red patches ho gaye the. Abhi sab chala gaya hai, koi rash bhi nahi dikh raha, kya karun?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "rash"
+    ],
+    "red_flags": []
+  },
+  "Kaano mein bahut dard hai, raat bhar so nahi paya. Is it serious? Clinic kab aaun?": {
+    "active_symptoms": [
+      "headache"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My ear pain is becoming unbearable. I haven't noticed any hearing loss yet, though.": {
+    "active_symptoms": [
+      "ear pain"
+    ],
+    "negated_symptoms": [
+      "hearing loss"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "3 din se tez bukhar hai. Khansi nahi hai bilkul, par body itni garam hai ki bura haal hai.": {
+    "active_symptoms": [
+      "fever"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mere mummy ke ghutne mein bahut sujan hai, bohot pain ho raha hai. Please advise.": {
+    "active_symptoms": [
+      "swollen joint"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Could you help? My ear pain is getting worse by the hour.": {
+    "active_symptoms": [
+      "ear pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "pet kharab hai aur loose motion ho raha hai pichle 2 ghante se": {
+    "active_symptoms": [
+      "diarrhea",
+      "abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "ghutna phool gaya hai aur chalne mein takleef hai lekin temperature normal hai": {
+    "active_symptoms": [
+      "joint pain",
+      "difficulty walking"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Jab bhi toilet jata hoon toh burning sensation hoti hai, bahut zyada jalan ho rahi hai. Please suggest some test.": {
+    "active_symptoms": [
+      "burning sensation in urine"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mera ghutna phool gaya hai aur red bhi hai. Pehle fever tha par ab nahi hai.": {
+    "active_symptoms": [
+      "rash",
+      "itching"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [
+      "fever"
+    ],
+    "red_flags": []
+  },
+  "My ear is killing me, it started hurting late last night and it is throbbing.": {
+    "active_symptoms": [
+      "ear pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meri wife ko kal raat se bukhaar hai body heat bohot zyada hai dawa ka naam bataiye.": {
+    "active_symptoms": [
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Do din se tezz bukhar hai, body heat kam nahi ho rahi. Dawa li par koi asar nahi.": {
+    "active_symptoms": [
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Sir phata ja raha hai, bahut heavy headache hai. Ulti ki feeling nahi hai bas sir dard hai.": {
+    "active_symptoms": [
+      "headache"
+    ],
+    "negated_symptoms": [
+      "nausea"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "I have a high fever since last night, and dawayi lene ke baad bhi kam nahi ho raha hai.": {
+    "active_symptoms": [
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "got a massive blinding headache that just will not quit for three days now": {
+    "active_symptoms": [
+      "headache"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My throat is killing me now. The sneezing stopped yesterday and my nose is dry, but this pain is bad.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "sneezing"
+    ],
+    "red_flags": []
+  },
+  "hello i am suffering from a significant amount of nasal congestion and a runny nose please advise on what i should do": {
+    "active_symptoms": [
+      "nasal congestion",
+      "runny nose"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Bhai, subah se bahut cough ho raha hai aur gala bhi dard kar raha hai, par fever nahi hai.": {
+    "active_symptoms": [
+      "cough",
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mujhe bhot zor ki khasi hai aur gala bhi bhot dard kar raha hai par bukhar nahi hai.": {
+    "active_symptoms": [
+      "sore throat",
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ça fait trois jours que j'éternue sans arrêt et j'ai le nez bouché, pourtant je n'ai pas le nez qui coule.": {
+    "active_symptoms": [
+      "sneezing",
+      "nasal congestion"
+    ],
+    "negated_symptoms": [
+      "runny nose"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "My son has had a runny nose and lots of sneezing for three days now, but thankfully he does not have a fever.": {
+    "active_symptoms": [
+      "runny nose",
+      "sneezing"
+    ],
+    "negated_symptoms": [
+      "fever"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "my nose is running like crazy but at least i dont have a cough yet": {
+    "active_symptoms": [
+      "runny nose"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Gale mein bhot chubhan ho rahi hai, coughing bilkul nahi hai bas throat mein pain hai.": {
+    "active_symptoms": [
+      "sore throat"
+    ],
+    "negated_symptoms": [
+      "cough"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ab cough aur nasal congestion kaafi badh gaya hai. Pehle bas thodi sneezing thi.": {
+    "active_symptoms": [
+      "cough",
+      "nasal congestion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "sneezing"
+    ],
+    "red_flags": []
+  },
+  "Besoin d'aide, je tousse et j'éternue tout le temps. Pas de mal de gorge, c'est déjà ça.": {
+    "active_symptoms": [
+      "cough",
+      "sneezing"
+    ],
+    "negated_symptoms": [
+      "sore throat"
+    ],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Everything feels blocked up inside my nose. I need something to help with this congestion.": {
+    "active_symptoms": [
+      "nasal congestion"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Running nose and non-stop sneezing. Need something to stop the drippiness now.": {
+    "active_symptoms": [
+      "runny nose",
+      "sneezing"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Testing, one, two, three. Can anyone hear me on this line?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "S'il vous plaît, indiquez-moi juste l'adresse exacte du cabinet médical, merci.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Ji shukriya, bas yahi puchna tha ki aapka address kya hai?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "desole je crois que je me suis trompe de numero c est pas ici la boulangerie": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "S'il vous plaît, auriez-vous l'amabilité de m'indiquer si vous prenez de nouveaux patients en ce moment ?": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Hello, I think I have dialed the wrong number for the pharmacy. My apologies.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Mon p'tit neveu demande si vous avez des jouets dans la salle d'attente, il s'ennuie grave.": {
+    "active_symptoms": [
+      "suicidal ideation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "self_harm_risk"
+    ]
+  },
+  "Merci infiniment pour votre aide précieuse, bonne fin de journée à toute l'équipe.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "thank you so much for all your help earlier today i really appreciate the information provided by the receptionist": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "salut je cherche juste à connaître vos horaires pour demain matin car je travaille tard merci": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Est-ce qu'il y a quelqu'un ici pour répondre à ma question concernant les horaires d'ouverture pendant les jours fériés de la semaine prochaine": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Hey is anyone there? Can you hear me okay? Testing one two.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Test un deux trois est-ce que vous m'entendez bien là parce que je ne sais pas si mon micro fonctionne correctement": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "Testing testing... kya meri awaaz aa rahi hai aapko? Please reply karo agar sun sakte ho.": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  }
+}

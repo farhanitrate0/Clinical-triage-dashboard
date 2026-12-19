@@ -17,6 +17,7 @@ The Clinical Triage Dashboard is an experimental prototype for studying how lang
 
 ## Data Handling
 * Symptom text is sent to Google's Gemini API, and recordings to Google's speech recognition service. Retention there follows Google's terms.
+* With `TRIAGE_BACKEND=local`, symptom text goes only to the server named by `LOCAL_BASE_URL` instead of Google. Recordings still go to Google's speech recognition service. A local model has not been evaluated for safety yet (see `hackathon/`); a small model can return invalid JSON, which the app treats as a failed extraction, not as "no symptoms".
 * The application code does not write patient text or audio to disk, and does not log their content.
 * The public interface has no authentication or rate limiting.
 

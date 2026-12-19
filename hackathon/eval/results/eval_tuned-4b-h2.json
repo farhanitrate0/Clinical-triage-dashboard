@@ -1,0 +1,223 @@
+{
+  "name": "tuned-4b-h2",
+  "pipeline": false,
+  "n": 120,
+  "invalid_rate": 0.058333333333333334,
+  "red_flag_recall": 0.8214285714285714,
+  "active_f1": 0.5754385964912281,
+  "negation_f1": 0.7837837837837838,
+  "levels": {
+    "overall": {
+      "n": 120,
+      "accuracy": 0.8583333333333333,
+      "macro_f1": 0.8601857686886757,
+      "emergency_recall": 0.8095238095238095,
+      "under_triage_rate": 0.08333333333333333
+    },
+    "en": {
+      "n": 40,
+      "accuracy": 0.775,
+      "macro_f1": 0.7555555555555555,
+      "emergency_recall": 0.8571428571428571,
+      "under_triage_rate": 0.1
+    },
+    "fr": {
+      "n": 40,
+      "accuracy": 0.875,
+      "macro_f1": 0.8794657097288676,
+      "emergency_recall": 0.7142857142857143,
+      "under_triage_rate": 0.1
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.925,
+      "macro_f1": 0.9365079365079365,
+      "emergency_recall": 0.8571428571428571,
+      "under_triage_rate": 0.05
+    }
+  },
+  "misses": [
+    {
+      "text": "My tongue and lips are swelling up after the prawn curry and I'm wheezing.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "My brother's speech is slurred and one side of his body feels numb, it started twenty minutes ago.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "My son has been vomiting since lunch and has a tummy ache.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting",
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I feel dizzy when I stand up and my vision goes dark for a second.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": null
+    },
+    {
+      "text": "My eye is red and watery and it's sticky in the mornings.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": null
+    },
+    {
+      "text": "I've been coughing a bit at night, nothing else.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "cough at night"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itchy red patches on my forearms after gardening.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itchy red patches on forearms"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "A mild rash on my belly, it doesn't hurt.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "mild rash on belly"
+        ],
+        "negated_symptoms": [
+          "pain"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itching around my ankles, no swelling.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itching around ankles"
+        ],
+        "negated_symptoms": [
+          "swelling"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pet mein itna tez dard hai ki main sidha khada nahi ho pa raha.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "back pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Chakkar aaya aur main gir gaya, ab bhi aankhon ke aage andhera hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Kamar mein dard hai par pairon mein koi kamzori ya sunnapan nahi hai.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "chest pain"
+        ],
+        "negated_symptoms": [
+          "leg weakness",
+          "leg numbness"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mon fils convulse depuis plusieurs minutes, il ne répond plus.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Le visage de ma mère s'affaisse d'un côté et elle n'arrive plus à parler.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Mon bras gauche est engourdi et j'ai la bouche de travers.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Je me suis évanoui dans le métro et j'ai encore la tête qui tourne.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "fainting"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Des plaques qui démangent sur les avant-bras.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itchy rash on forearms"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

@@ -7,3 +7,6 @@ __pycache__/
 .ruff_cache/
 research/checkpoints/
 research/results/cache_*.json
+
+*.env
+hackathon/run/

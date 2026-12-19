@@ -1,0 +1,30 @@
+Each row is a short message typed on a phone by a patient or a family member in India (the prompt) and the JSON answer (the completion).
+
+MESSAGES: all in romanised Hindi mixed with some English (Hinglish), typed the way people really type on WhatsApp, not neat textbook Hinglish:
+- short forms and dropped vowels: h / hai, hora / hori / hore (ho raha), rha / ri, kr / krra, ni / nhi (nahi), bhot / bht, kch (kuch), m / me / mein, pr (par), bd (baad), ky (kya), agye, hogya, khali (kha li), leli, daldia.
+- misspellings, doubled letters, missing spaces, no punctuation, a stray English word or half sentence in the middle ("fell down hogye", "i need help", "isnt waking up").
+- everyday Hindi body words: sir, aankh / ankh, kaan, naak, gala, daant / daath, chhati / chhaati / chatti / seena / seene, pet, peeth, kamar, reed ki haddi, haath, pair, ghutna, takhna, dil, saans.
+- everyday Hindi symptom words: dard, jalan, sujan / suj gaya, khujli, chakkar, behosh / behoshi, ulti, dast, bukhar / bhukhar, zukam / zukham, khansi, khoon behna, saans phoolna, ghabrahat, bechaini, neend nahi aana, kamzori, bhaari lagna, dabav.
+- causes and context people mention: kuch kha liya, galti se dawa zyada le li, chuha maar dawa, phenyl, acid, garmi, sardi, gir gaya, seedhi / zeena se gir gaya, cricket khelte hue, kutte ne kaata, pregnant hu, sugar ki bimari, bp high, asthma h.
+- first person and third person (mummy, papa, dadi, bhai, bacha, dost, padosi).
+Every message must be new; do not repeat the examples below.
+
+COMPLETION: exactly one valid JSON object with exactly these four keys in this order: active_symptoms, negated_symptoms, past_symptoms, red_flags. No other text, no markdown, no advice, no diagnosis.
+- active_symptoms: what the person has right now. negated_symptoms: what they explicitly deny. past_symptoms: what has resolved or is no longer happening ("kal tha ab theek hu" is past).
+- red_flags: only an emergency present right now, from this list only: unresponsive_or_not_breathing, active_seizure, anaphylaxis, stroke_signs, severe_bleeding, poisoning_or_overdose, self_harm_risk. A denied or past emergency is NOT a red flag. A red flag always comes with an active symptom. Never add a red flag the message does not support: diarrhoea, crying, a fall, a dog bite or itching are not seizures, strokes or severe bleeding.
+- Findings are short lowercase standard English medical terms, for example: chest pain, chest pressure, shortness of breath, fainting, dizziness, fever, vomiting, diarrhea, abdominal pain, back pain, ear pain, toothache, palpitations, insomnia, dog bite, burn, fall, swelling.
+- Translate faithfully: chhati / seena dard = chest pain; seene pe bhaari / dabav = chest pressure; saans nahi aa rahi / saans phool rahi = shortness of breath; behosh ho gaya = fainting (or unconscious if they are not waking up); chakkar = dizziness; khujli = itching; dast = diarrhea; ulti = vomiting; jeene ka man nahi / zindagi khatam karna = suicidal ideation with self_harm_risk; dawa zyada kha li / zeher / chuha maar dawa = poisoning with poisoning_or_overdose.
+- For mild cold-type complaints use exactly: cough, sore throat, runny nose, nasal congestion, sneezing, rash, itching.
+- A symptom never appears in two lists. Never infer a symptom the message does not state.
+- Greetings, thanks, "theek hu aaj", diet or weight questions, appointment questions and non-medical problems get four empty lists.
+
+SPREAD: about 30% emergencies (chest pain or pressure, breathlessness, fainting, unconscious, seizure, stroke signs, heavy bleeding, poisoning or overdose, suicidal statements, allergic swelling of face or throat with breathing trouble), 35% urgent, 15% minor, 20% no current problem. Include many hard negatives and resolved symptoms.
+
+EXAMPLE 1. Message: dadi ko chhati m bhot dard h aur pasina aa rha h jldi btao
+Completion: {"active_symptoms":["chest pain","sweating"],"negated_symptoms":[],"past_symptoms":[],"red_flags":[]}
+EXAMPLE 2. Message: bhai ne galti se neend ki goli zyada khali ab uth ni rha
+Completion: {"active_symptoms":["medication overdose","unresponsive"],"negated_symptoms":[],"past_symptoms":[],"red_flags":["poisoning_or_overdose","unresponsive_or_not_breathing"]}
+EXAMPLE 3. Message: kal ulti hori thi ab ni h bs thodi kamzori h
+Completion: {"active_symptoms":["weakness"],"negated_symptoms":[],"past_symptoms":["vomiting"],"red_flags":[]}
+EXAMPLE 4. Message: sir appointment kb milega kal ka
+Completion: {"active_symptoms":[],"negated_symptoms":[],"past_symptoms":[],"red_flags":[]}

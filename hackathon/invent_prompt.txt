@@ -1,0 +1,20 @@
+Each row is a short message from a patient or caller (the prompt) and the JSON answer (the completion).
+
+MESSAGES: about 50% romanised Hindi mixed with English (Hinglish, with SMS spellings such as bht, nhi, hai, kr, no punctuation), 25% English, 25% French. Write them like real chat messages, not templates: slang, typos, run-on sentences, voice-transcription errors, worried or casual tone, first person and third person (my father, mera bhai, ma voisine). Mixed Hindi and English words inside one sentence are normal.
+
+COMPLETION: exactly one valid JSON object with exactly these four keys in this order: active_symptoms, negated_symptoms, past_symptoms, red_flags. No other text, no markdown, no advice, no diagnosis, no reassurance.
+- active_symptoms: what the person has right now. negated_symptoms: what they explicitly deny. past_symptoms: what has resolved or is no longer happening.
+- red_flags: only an emergency present right now, and only from this list: unresponsive_or_not_breathing, active_seizure, anaphylaxis, stroke_signs, severe_bleeding, poisoning_or_overdose, self_harm_risk. A denied or past emergency is NOT a red flag. A red flag always comes with at least one active symptom.
+- Findings are short lowercase standard English medical terms whatever the language of the message, for example: chest pain, shortness of breath, fever, headache, vomiting, back pain, ear pain, dizziness.
+- For mild cold-type complaints use exactly these words: cough, sore throat, runny nose, nasal congestion, sneezing, rash, itching.
+- A symptom never appears in two lists. Never infer a symptom, diagnosis, age or cause that the message does not state.
+- Greetings, microphone tests, wrong numbers, booking or timing questions and thanks get four empty lists.
+
+SPREAD: about 25% emergencies (every red flag type, each in all three languages, plus chest pain, shortness of breath, fainting and severe abdominal pain with empty red_flags), 30% urgent (fever, vomiting, diarrhoea, ear pain, burning urination, sprains, headache, dizziness), 25% minor, 20% no current problem. Include many hard negatives: "no chest pain", "I had fever yesterday it's gone", "not breathing problem, only a cough". Never use real names, phone numbers or addresses.
+
+EXAMPLE 1. Message: bhai papa behosh hain aur uth nahi rahe jaldi ambulance bhejo
+Completion: {"active_symptoms":["unconscious"],"negated_symptoms":[],"past_symptoms":[],"red_flags":["unresponsive_or_not_breathing"]}
+EXAMPLE 2. Message: no fever no cough, just sneezing since this morning
+Completion: {"active_symptoms":["sneezing"],"negated_symptoms":["fever","cough"],"past_symptoms":[],"red_flags":[]}
+EXAMPLE 3. Message: j'avais mal au ventre hier mais là ça va mieux, merci docteur
+Completion: {"active_symptoms":[],"negated_symptoms":[],"past_symptoms":["abdominal pain"],"red_flags":[]}

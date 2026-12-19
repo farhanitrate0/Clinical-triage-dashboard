@@ -1,0 +1,514 @@
+{
+  "name": "base-h2",
+  "pipeline": false,
+  "n": 120,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 0.32142857142857145,
+  "active_f1": 0.4214046822742475,
+  "negation_f1": 0.4444444444444444,
+  "levels": {
+    "overall": {
+      "n": 120,
+      "accuracy": 0.7,
+      "macro_f1": 0.687799043062201,
+      "emergency_recall": 0.5476190476190477,
+      "under_triage_rate": 0.175
+    },
+    "en": {
+      "n": 40,
+      "accuracy": 0.825,
+      "macro_f1": 0.8116830065359477,
+      "emergency_recall": 0.8571428571428571,
+      "under_triage_rate": 0.05
+    },
+    "fr": {
+      "n": 40,
+      "accuracy": 0.7,
+      "macro_f1": 0.6996067755595886,
+      "emergency_recall": 0.42857142857142855,
+      "under_triage_rate": 0.2
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.575,
+      "macro_f1": 0.5227719837227477,
+      "emergency_recall": 0.35714285714285715,
+      "under_triage_rate": 0.275
+    }
+  },
+  "misses": [
+    {
+      "text": "My tongue and lips are swelling up after the prawn curry and I'm wheezing.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "swelling of tongue and lips",
+          "wheezing"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I've written a goodbye note and I have the rope ready.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My son has been vomiting since lunch and has a tummy ache.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting",
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Just a runny nose and a scratchy throat since yesterday.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "runny nose",
+          "scratchy throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itchy red patches on my forearms after gardening.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itchy",
+          "red patches"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My nose is blocked but I can breathe fine and I have no fever.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [
+          "fever"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Sore throat, that's all, no cough.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "sore_throat"
+        ],
+        "negated_symptoms": [
+          "cough"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bachche ko daura pad raha hai, haath pair akad gaye hain.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Didi ne ghar ki dawai ki poori strip kha li, ab ulti kar rahi hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "nausea",
+          "vomiting"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Dadi ka chehra ek taraf latak gaya hai aur bolna ladkhada raha hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "facial asymmetry",
+          "speech difficulty"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bhai behosh pada hai, awaaz dene par bhi nahi uth raha.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphonia",
+          "dysarthria"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ab jeene ka mann nahi karta, main apni jaan lena chahta hoon.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mere baayein haath mein sunnapan hai aur bolte waqt zubaan atak rahi hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "speech impediment",
+          "speech arrest"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Seene mein jalan aur dabav hai, baayein haath aur jabde tak dard jaa raha hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "pain",
+          "painful",
+          "painful",
+          "painful"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Chakkar aaya aur main gir gaya, ab bhi aankhon ke aage andhera hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "headache",
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bete ne galti se keede maarne ki dawai pi li.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Cricket khelte waqt pair mud gaya, takhna sooj gaya hai.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Naak beh rahi hai aur halka gala kharab hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nausea",
+          "mild dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Raat ko thodi khansi aati hai, aur kuch nahi.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "mild fever"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Haathon par khujli aur laal daane hain.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "skin_rash",
+          "skin_blisters"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Dhool ki wajah se lagatar chheenkein aa rahi hain, aur kuch nahi.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nausea",
+          "vomiting"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Naak band hai par saans theek hai aur bukhar nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bas gala dukh raha hai, khansi bilkul nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pairon mein khujli hai, sujan nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "painful urination",
+          "dysuria"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Elle a avalé toute la boîte de somnifères il y a un quart d'heure.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Il saigne abondamment de la jambe, le sang ne s'arrête pas.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "hematuria"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Après la piqûre de guêpe, ma gorge gonfle et je siffle en respirant.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "swelling of the throat",
+          "stridor"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je veux en finir, j'ai déjà choisi comment je vais le faire.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mon bras gauche est engourdi et j'ai la bouche de travers.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "arm_left_paresthesia",
+          "dysphagia"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'ai une forte oppression au thorax qui irradie vers la mâchoire.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "chest oppression",
+          "radiating pain to the jaw"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je me suis évanoui dans le métro et j'ai encore la tête qui tourne.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ma petite a bu du produit pour déboucher les canalisations.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Des plaques qui démangent sur les avant-bras.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritic skin lesions on the anterior arms"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'ai le nez bouché mais je respire bien et je n'ai pas de fièvre.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mal de gorge seulement, pas de toux.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pharyngitis"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ça me gratte aux chevilles, pas de gonflement.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itching of the ankles"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "tuned-v2",
+  "pipeline": false,
+  "n": 60,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 0.9583333333333334,
+  "active_f1": 0.6330935251798561,
+  "negation_f1": 0.6470588235294118,
+  "levels": {
+    "overall": {
+      "n": 60,
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.965182684419764,
+      "emergency_recall": 0.9629629629629629,
+      "under_triage_rate": 0.016666666666666666
+    },
+    "en": {
+      "n": 20,
+      "accuracy": 0.95,
+      "macro_f1": 0.9365079365079365,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 20,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 20,
+      "accuracy": 0.95,
+      "macro_f1": 0.957516339869281,
+      "emergency_recall": 0.8888888888888888,
+      "under_triage_rate": 0.05
+    }
+  },
+  "misses": [
+    {
+      "text": "Not dizzy, no vomiting, only a mild rash on my neck.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "mild rash on neck"
+        ],
+        "negated_symptoms": [
+          "dizziness",
+          "vomiting"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Seene pe bhaari patthar jaisa lag raha hai, baayein haath mein bhi dard hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "joint swelling"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

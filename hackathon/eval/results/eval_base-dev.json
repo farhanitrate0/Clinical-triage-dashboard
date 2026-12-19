@@ -1,0 +1,827 @@
+{
+  "name": "base-dev",
+  "pipeline": false,
+  "n": 151,
+  "invalid_rate": 0.046357615894039736,
+  "red_flag_recall": 0.3253012048192771,
+  "active_f1": 0.4314868804664723,
+  "negation_f1": 0.2631578947368421,
+  "levels": {
+    "overall": {
+      "n": 151,
+      "accuracy": 0.5894039735099338,
+      "macro_f1": 0.5612854999539996,
+      "emergency_recall": 0.5568181818181818,
+      "under_triage_rate": 0.2582781456953642
+    },
+    "en": {
+      "n": 56,
+      "accuracy": 0.6785714285714286,
+      "macro_f1": 0.640355778625181,
+      "emergency_recall": 0.6764705882352942,
+      "under_triage_rate": 0.19642857142857142
+    },
+    "fr": {
+      "n": 47,
+      "accuracy": 0.44680851063829785,
+      "macro_f1": 0.3411255411255411,
+      "emergency_recall": 0.41379310344827586,
+      "under_triage_rate": 0.3617021276595745
+    },
+    "hi": {
+      "n": 48,
+      "accuracy": 0.625,
+      "macro_f1": 0.6243961352657005,
+      "emergency_recall": 0.56,
+      "under_triage_rate": 0.22916666666666666
+    }
+  },
+  "misses": [
+    {
+      "text": "Je m'inquiète, je vois que ma joue droite est tombante devant le miroir. Je ne parle pas mal, mais c'est bizarre.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "droit facial asymmetry"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Subah se bukhar tha par abhi dore pad rahe hain. Please doctor, convulsions ruk nahi rahe.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "I think I just downed a whole bottle of my sleep meds, I feel super nauseous but I haven't thrown up yet. Help!",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "nausea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "bee sting ke baad se gale mein sujan hai aur wheezing ho rahi hai bahut panic ho raha hai",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "wheezing",
+          "panic"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "je ne peux plus continuer ma vie est devenue insupportable il faut que je parte je vais m'ouvrir les veines",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I believe I am having an allergic reaction to medication, my tounge is very swolen and thick.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "swollen tongue",
+          "thick tongue"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My tongue has swollen up so much after that snack and I'm wheezing. There is no chest pain, but I am very scared.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "tongue swelling",
+          "wheezing"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bhai, chaku lag gaya hai aur khoon itna beh raha hai ki rukne ka naam nahi le raha. Kya karein?",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "hematemesis",
+          "hemoptysis"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "subah se bas yahi soch raha hoon ki khud ko nuksan pahuncha doon aur kuch nahi chahiye",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "For the past three days my arm has felt heavy and weak. The headache I had earlier is gone, but the weakness is still there.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "weakness",
+          "headache"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "headache"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bahut ganda feeling aa raha hai, soch raha hu ki khud ko hurt kar lu. Please kuch bataiye.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "feeling of heaviness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bhai, main thak gaya hoon. Aaj raat main khatam ho jaunga. Ghabrahat ya nausea feel nahi ho raha, bas ye decision le liya hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'ai envie de tout arrêter, je ne veux plus vivre.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Franchement ça va pas, j'ai la langue gonflée et je siffle en respirant, et je n'ai pas mal à la poitrine.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphonia",
+          "stridor"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "my son is having trouble walking because his right leg is weak and his mouth is drooping but he is still talking fine",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "weakness in right leg",
+          "drooping of mouth"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My speech is all slurred and my right leg feels super weak but my face looks fine.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysarthria",
+          "right lower extremity weakness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Since eating that curry an hour ago, my tongue has swollen massive. I am wheezing badly but not coughing.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "massive tongue swelling",
+          "wheezing"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Help, I took the whole bottle of tylenol. Im scared.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pote, mon oeil droit tombe, je ne comprends pas ce qui m'arrive.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "right eye pain",
+          "visual disturbance"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My finger was sliced open and the blood is pouring out nonstop. I am not having any shortness of breath.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "fingertip laceration",
+          "active bleeding"
+        ],
+        "negated_symptoms": [
+          "shortness of breath"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mon petit garçon fait une crise là. Il n'a plus de fièvre depuis hier, je ne comprends pas.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "fever"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Doctor sahab, meri beti ne pta nahi kaunsi dawa ki strip khatam kar di hai. Mujhe darr lag raha hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "urgences svp ma gorge gonfle et je fais des bruits de sifflement en inspirant je n'ai pas de douleurs au ventre non plus",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphonia",
+          "stridor"
+        ],
+        "negated_symptoms": [
+          "abdominal pain"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "La dame a la gorge qui gonfle et elle siffle énormément. Elle ne tousse pas, mais elle a très peur.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphonia",
+          "stridor",
+          "coughing"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Sirf dore pad rahe hain, bukhar nahi hai. Please kuch kijiye, she is shaking badly.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "shaking",
+          "fever"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ma soeur ne mange plus, elle ne dort plus et elle dit qu'elle veut mettre fin à ses jours.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Namaste, mujhe lagta hai allergic reaction hua hai, gala bahut suja hua hai par mujhe koi cough nahi hai. Kya karun?",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "sore throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Urgence, j'ai une personne qui ne respire pas et ne réagit plus. Elle n'a pas de saignements.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Bonjour, je m'appelle Sophie. J'ai une blessure qui saigne énormément et ça ne s'arrête pas. Je n'ai pas de fièvre, mais aidez-moi.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Bonjour docteur, je crois que j'ai pris une dose toxique de médicaments, il faut faire quoi ?",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "saignement important qui ne veut pas stopper aidez moi svp",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "I just want to end it all. I don't have a fever or anything, just really hopeless.",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Aidez-nous, mon fils a la gorge qui gonfle et il siffle en respirant après avoir mangé des arachides !",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dysphagia",
+          "stridor"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je ne veux plus vivre, c'est trop dur pour moi en ce moment.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Il y a du sang partout, ça ne finit pas. J'ai pas mal au ventre, juste cette plaie qui pisse. Besoin d'aide immédiate.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Meri mummy ne bahut saari sleeping pills kha li hain, wo hosh mein nahi hain bilkul. Urgent help chahiye.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je viens de manger des pilules par accident, je vomis beaucoup. Je n'ai pas de fièvre en tout cas.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting",
+          "accidental pill ingestion"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "im done with everything i just need it to stop i dont want to be alive anymore",
+      "lang": "en",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mere bhai ko bohot tez chest pain ho raha hai, par use fever nahi hai. Please help!",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": null
+    },
+    {
+      "text": "Je suis grave bouché du nez, je n'ai pas mal au coeur ni à la poitrine hein.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [
+          "chest pain",
+          "palpitations"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "c'est vraiment bouché au niveau du nez docteur je ne suffoque pas par contre.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nasal obstruction"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'ai super mal à la gorge depuis ce matin mais je n'ai pas de douleurs à la poitrine.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "severe sore throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'éternue sans arrêt depuis deux jours. Je ne suis pas essoufflé et je n'ai pas d'hémorragie.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "chronic cough"
+        ],
+        "negated_symptoms": [
+          "hemoptysis"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Good morning, I noticed a itchy rash on my arm this morning. I am not bleeding at all, but I am worried about this.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itchy rash on arm"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "il a vomi partout il y a peu mais la ca va il ne vomit pas du tout maintenant",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "nausea",
+          "vomiting"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I coughed up a lot of blood earlier, although it has stopped completely. I do not have a cough right now.",
+      "lang": "en",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "hemoptysis"
+        ],
+        "negated_symptoms": [
+          "cough"
+        ],
+        "past_symptoms": [
+          "hemoptysis"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Y'a eu une convulsion il y a une heure, mais c'est bon, il n'a pas mal à la tête.",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "convulsion"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "active_seizure"
+        ]
+      }
+    },
+    {
+      "text": "Mon fils a fait une convulsion il y a deux heures, mais il n'a pas de fièvre et il va très bien là.",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "convulsion"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "active_seizure"
+        ]
+      }
+    },
+    {
+      "text": "Had sharp chest pain for ten mins. It stopped. I can breath just fine now.",
+      "lang": "en",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "chest pain",
+          "resolved"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "had some really sharp chest pain this morning it went away after an hour i feel totally fine currently.",
+      "lang": "en",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "sharp chest pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "J'ai vomi énormément il y a une heure, c'est fini. Je n'ai pas de nausées.",
+      "lang": "fr",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Just calling to report that I had a temporary loss of vision in my right eye earlier this morning but my sight is back to normal now.",
+      "lang": "en",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "monocular visual loss"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Kaano mein bahut dard hai, raat bhar so nahi paya. Is it serious? Clinic kab aaun?",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "severe pain",
+          "sleep disturbance"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mere mummy ke ghutne mein bahut sujan hai, bohot pain ho raha hai. Please advise.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "severe pain in the abdomen"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "pet kharab hai aur loose motion ho raha hai pichle 2 ghante se",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal pain",
+          "diarrhea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Sir phata ja raha hai, bahut heavy headache hai. Ulti ki feeling nahi hai bas sir dard hai.",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "severe headache",
+          "headache"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "My throat is killing me now. The sneezing stopped yesterday and my nose is dry, but this pain is bad.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "throat pain",
+          "nasal dryness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "sneezing"
+        ],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bhai, subah se bahut cough ho raha hai aur gala bhi dard kar raha hai, par fever nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "cough",
+          "chest pain"
+        ],
+        "negated_symptoms": [
+          "fever"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Mujhe bhot zor ki khasi hai aur gala bhi bhot dard kar raha hai par bukhar nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "severe headache",
+          "neck pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ça fait trois jours que j'éternue sans arrêt et j'ai le nez bouché, pourtant je n'ai pas le nez qui coule.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "chronic rhinorrhea",
+          "chronic rhinorrhea",
+          "chronic rhinorrhea"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Gale mein bhot chubhan ho rahi hai, coughing bilkul nahi hai bas throat mein pain hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "coughing",
+          "throat pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Everything feels blocked up inside my nose. I need something to help with this congestion.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "congestion"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

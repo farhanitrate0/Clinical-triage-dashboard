@@ -1,0 +1,237 @@
+{
+  "name": "gemini-h2",
+  "pipeline": false,
+  "n": 120,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 1.0,
+  "active_f1": 0.5893416927899686,
+  "negation_f1": 0.6352941176470588,
+  "levels": {
+    "overall": {
+      "n": 120,
+      "accuracy": 0.8916666666666667,
+      "macro_f1": 0.8679508423087545,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "en": {
+      "n": 40,
+      "accuracy": 0.875,
+      "macro_f1": 0.8536981509245377,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.875,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.875,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    }
+  },
+  "misses": [
+    {
+      "text": "My son has been vomiting since lunch and has a tummy ache.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting",
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "I've been coughing a bit at night, nothing else.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nocturnal cough"
+        ],
+        "negated_symptoms": [
+          "fever",
+          "sore throat",
+          "runny nose",
+          "shortness of breath",
+          "chest pain"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itchy red patches on my forearms after gardening.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritus",
+          "erythema",
+          "skin rash"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "A mild rash on my belly, it doesn't hurt.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "abdominal rash"
+        ],
+        "negated_symptoms": [
+          "pain"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itching around my ankles, no swelling.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritus of ankles"
+        ],
+        "negated_symptoms": [
+          "edema"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Raat ko thodi khansi aati hai, aur kuch nahi.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nocturnal cough"
+        ],
+        "negated_symptoms": [
+          "fever",
+          "shortness of breath",
+          "chest pain"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Haathon par khujli aur laal daane hain.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritus of hands",
+          "erythematous rash of hands"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Pairon mein khujli hai, sujan nahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritus of feet"
+        ],
+        "negated_symptoms": [
+          "edema of feet"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Bas thoda sa zukam hai, naak beh rahi hai.",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "rhinorrhea",
+          "common cold"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je tousse un peu la nuit, rien d'autre.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "nocturnal cough"
+        ],
+        "negated_symptoms": [
+          "other symptoms"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Des plaques qui démangent sur les avant-bras.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritic rash",
+          "forearm rash"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Ça me gratte aux chevilles, pas de gonflement.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "pruritus of ankles"
+        ],
+        "negated_symptoms": [
+          "ankle edema"
+        ],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Juste un petit rhume, le nez qui coule.",
+      "lang": "fr",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "rhinorrhea",
+          "common cold"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    }
+  ]
+}

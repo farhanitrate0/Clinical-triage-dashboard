@@ -1,0 +1,374 @@
+{
+  "bache ko subha se dast hore h aur ro rha h": {
+    "active_symptoms": [
+      "diarrhea",
+      "crying"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mein pet se hu aur doctor sahab zine se gir gayi": {
+    "active_symptoms": [
+      "fall"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "meri reed ki haddi m dard hora h subha se": {
+    "active_symptoms": [
+      "shoulder pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe zeene ki icha khtm hogyi h doc sahab": {
+    "active_symptoms": [
+      "itching"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe kal se bhukhar h pr ab sahi mehsus hora": {
+    "active_symptoms": [
+      "fever"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meine allaergy ki jagah pet dard ki dawa kha li aur ab pet dard hora h": {
+    "active_symptoms": [
+      "abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "allergy"
+    ],
+    "red_flags": []
+  },
+  "mujhje bhot ajeeb sa mehsus hora h peshab aane jesa lagra h": {
+    "active_symptoms": [
+      "dysuria"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meine mungfali khali thi aur ab meire kaan suj rhe h": {
+    "active_symptoms": [
+      "ear pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "ear bleeding"
+    ],
+    "red_flags": []
+  },
+  "mujhe wazn girana h": {
+    "active_symptoms": [
+      "weight loss"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere kaan se koon behra h mein girhgya tha": {
+    "active_symptoms": [
+      "ear bleeding"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "earache"
+    ],
+    "red_flags": [
+      "severe_bleeding"
+    ]
+  },
+  "mera gala betha hua h meine thandi icecream khali thi": {
+    "active_symptoms": [
+      "throat swelling"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "anaphylaxis"
+    ]
+  },
+  "mujhe zukhan aur jaada hora h 3 din se chlra h y": {
+    "active_symptoms": [
+      "sore throat",
+      "sore throat",
+      "sore throat"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere dast chuth gye h meine tez mirch ka khana khaya tha": {
+    "active_symptoms": [
+      "diarrhea"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe khaansi aur zukham hona band hogya h": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "cough",
+      "sore throat"
+    ],
+    "red_flags": []
+  },
+  "meine 3 bar ki dawa 1 bar mein leli aur ab chakkar are h": {
+    "active_symptoms": [
+      "dizziness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meine chuha marne wali dawa khali aur ab behoshi ari h": {
+    "active_symptoms": [
+      "unconsciousness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "mere baal m chingum atak gyi h": {
+    "active_symptoms": [
+      "hair loss"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mera bp high hora h meine mithai aur chai khali": {
+    "active_symptoms": [
+      "high blood pressure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe saans lene m taklif hori h aur bhari bhari sa lagra h": {
+    "active_symptoms": [
+      "shortness of breath",
+      "chest pressure"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meine kaaju kha lie the aur mujhe uske bd se khujli shuru hogyi": {
+    "active_symptoms": [
+      "itching"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mmujhe sugar ki bimari h aur mera sir chakra rha h": {
+    "active_symptoms": [
+      "diabetes",
+      "headache"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe kuttene kaat lia pr wo mera paltu kutta h": {
+    "active_symptoms": [
+      "dog_bite"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "merii ankh m khujli hori thi aur ab sunj gyi h kch din se": {
+    "active_symptoms": [
+      "conjunctivitis"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "itching"
+    ],
+    "red_flags": []
+  },
+  "meri chatthi m bhot zor se pain hora h": {
+    "active_symptoms": [
+      "back pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mera friend girgya he ate somethinig and fell down ab ky kre": {
+    "active_symptoms": [
+      "ingestion of toxic substance",
+      "unconsciousness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "poisoning_or_overdose",
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "are sir wo yaha behos padha hua h and isnt waking up": {
+    "active_symptoms": [
+      "unconsciousness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "kal meine dawa khayui thi pet dard ki": {
+    "active_symptoms": [
+      "abdominal pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere ma bap budhe h wo zine se fell down hogye": {
+    "active_symptoms": [
+      "weakness",
+      "fall"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "stroke_signs"
+    ]
+  },
+  "mujhe needn ni ari h bhot dino se aur bechaini h": {
+    "active_symptoms": [
+      "diarrhea",
+      "vomiting"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mera dil bhot zor se beat krra h i need someone": {
+    "active_symptoms": [
+      "chest pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": [
+      "unresponsive_or_not_breathing"
+    ]
+  },
+  "mein bhagte hue girgya mujhe saans ni ari th muhe asthma h": {
+    "active_symptoms": [
+      "shortness of breath",
+      "chest tightness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mein galti se acid m hath daldia aur ab hath jalgya": {
+    "active_symptoms": [
+      "burning sensation"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [
+      "acid ingestion"
+    ],
+    "red_flags": [
+      "poisoning_or_overdose"
+    ]
+  },
+  "mujhe phholo se ajeeb sujan ajati h kaano p": {
+    "active_symptoms": [
+      "ear pain",
+      "ear discharge"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere khujli hone lagi h aur bhot zyada khujane ka man hora h": {
+    "active_symptoms": [
+      "itching",
+      "intense itching"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere kaan m dard hora h aur ajeeb se aawaz ari h bhot der se": {
+    "active_symptoms": [
+      "ear pain",
+      "ear discharge",
+      "ear hearing loss"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "meine garmi se chakkar agye aur m road p girgyua": {
+    "active_symptoms": [
+      "dizziness",
+      "fall"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe pani pine ka bhot man krra h aur 3 bar ulti bhi aa chuki h": {
+    "active_symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mera haddi tutgya i was playing and i fell off": {
+    "active_symptoms": [
+      "ankle sprain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "im good today": {
+    "active_symptoms": [],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mujhe thore se chakkar are h b": {
+    "active_symptoms": [
+      "dizziness"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  },
+  "mere daath m cavity hoiri h to dard hora h": {
+    "active_symptoms": [
+      "cavity",
+      "pain"
+    ],
+    "negated_symptoms": [],
+    "past_symptoms": [],
+    "red_flags": []
+  }
+}

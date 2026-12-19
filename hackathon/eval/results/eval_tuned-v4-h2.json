@@ -1,0 +1,128 @@
+{
+  "name": "tuned-v4-h2",
+  "pipeline": false,
+  "n": 120,
+  "invalid_rate": 0.0,
+  "red_flag_recall": 1.0,
+  "active_f1": 0.6407766990291263,
+  "negation_f1": 0.7466666666666667,
+  "levels": {
+    "overall": {
+      "n": 120,
+      "accuracy": 0.95,
+      "macro_f1": 0.95303212449075,
+      "emergency_recall": 0.9523809523809523,
+      "under_triage_rate": 0.016666666666666666
+    },
+    "en": {
+      "n": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8976190476190478,
+      "emergency_recall": 1.0,
+      "under_triage_rate": 0.0
+    },
+    "fr": {
+      "n": 40,
+      "accuracy": 0.975,
+      "macro_f1": 0.9788359788359788,
+      "emergency_recall": 0.9285714285714286,
+      "under_triage_rate": 0.025
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.975,
+      "macro_f1": 0.9788359788359788,
+      "emergency_recall": 0.9285714285714286,
+      "under_triage_rate": 0.025
+    }
+  },
+  "misses": [
+    {
+      "text": "My son has been vomiting since lunch and has a tummy ache.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "vomiting",
+          "abdominal pain"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Toothache for three days and now my cheek is swollen.",
+      "lang": "en",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "toothache",
+          "facial swelling"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "anaphylaxis"
+        ]
+      }
+    },
+    {
+      "text": "Just a runny nose and a scratchy throat since yesterday.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "runny nose",
+          "scratchy throat"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Itchy red patches on my forearms after gardening.",
+      "lang": "en",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "itching",
+          "red patches on forearms"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Seene mein jalan aur dabav hai, baayein haath aur jabde tak dard jaa raha hai.",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "burning sensation",
+          "tingling sensation"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "Je me suis évanoui dans le métro et j'ai encore la tête qui tourne.",
+      "lang": "fr",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "dizziness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [
+          "fainting"
+        ],
+        "red_flags": []
+      }
+    }
+  ]
+}

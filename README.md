@@ -11,6 +11,23 @@ The language model never chooses the level. It has been tested only on synthetic
 
 > **Research prototype.** This is not a medical device and has not been clinically validated. Text is sent to Google's Gemini API and audio to Google's speech recognition service, so do not enter real patient information. See [CLINICAL_SAFETY_AUDIT.md](CLINICAL_SAFETY_AUDIT.md).
 
+## Experiment: an open model for the extraction step (Adaptive Intelligence Challenge)
+
+The app currently uses Gemini for extraction. For the Adaption Adaptive Intelligence Challenge (December 2026) I tested whether a small open model could do this step instead, so patient text could stay on the device. I trained Qwen3.5-2B with Adaption's Invent a Dataset, Expand, AutoScientist and Visualize. Gemini remains the default; the app may move to the open model if it proves better on real messages, which it does not yet.
+
+| | Accuracy | Emergency recall | Over-triage |
+|---|---|---|---|
+| Qwen3.5-2B, untuned | 62.2% | 43.5% | 14.4% |
+| **Qwen3.5-2B + LoRA (v4)** | **95.6%** | **95.7%** (66/69) | **2.8%** |
+| Gemini 3.1 Flash-Lite | 89.4% | 98.6% (68/69) | 10.0% |
+
+180 held-out synthetic sentences in English, Hinglish and French; v4 vs Gemini accuracy McNemar p = 0.027. On 41 real WhatsApp-style Hinglish messages the model is weaker (61% vs Gemini's 85%); see the model card for every error and limit.
+
+- **Model:** [Hugging Face](https://huggingface.co/Farhanitrate0/triage-extractor-qwen3.5-2b-lora) · [Kaggle](https://www.kaggle.com/models/mohdfarhanali/triage-extractor-qwen3-5-2b-lora)
+- **Model card, data, eval and stats scripts:** [hackathon/](hackathon/MODEL_CARD.md)
+
+![Results](hackathon/figures/results.png)
+
 ---
 
 ## Demo
@@ -150,6 +167,20 @@ streamlit run app.py                   # terminal 2
 pip install -r requirements-dev.txt
 pytest
 ```
+
+**Local model instead of Gemini** (optional, added for the Adaption Adaptive Intelligence Challenge)
+
+Set `TRIAGE_BACKEND=local` to send the extraction step to any OpenAI-compatible server
+(Ollama, vLLM, llama.cpp) instead of Gemini, so patient text stays on your machine. Voice
+input still uses Google's speech service.
+
+```bash
+export TRIAGE_BACKEND=local
+export LOCAL_MODEL=<model name on your server>
+export LOCAL_BASE_URL=http://localhost:11434/v1   # default: Ollama
+```
+
+The challenge model, its results and how to serve it are in [hackathon/MODEL_CARD.md](hackathon/MODEL_CARD.md).
 
 ---
 

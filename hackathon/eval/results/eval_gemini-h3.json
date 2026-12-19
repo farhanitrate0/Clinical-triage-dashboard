@@ -1,0 +1,103 @@
+{
+  "name": "gemini-h3",
+  "pipeline": false,
+  "n": 41,
+  "invalid_rate": 0.024390243902439025,
+  "red_flag_recall": 1.0,
+  "active_f1": 0.6336633663366337,
+  "negation_f1": 1.0,
+  "levels": {
+    "overall": {
+      "n": 41,
+      "accuracy": 0.8536585365853658,
+      "macro_f1": 0.8385281385281386,
+      "emergency_recall": 0.9,
+      "under_triage_rate": 0.04878048780487805
+    },
+    "hi": {
+      "n": 41,
+      "accuracy": 0.8536585365853658,
+      "macro_f1": 0.8385281385281386,
+      "emergency_recall": 0.9,
+      "under_triage_rate": 0.04878048780487805
+    }
+  },
+  "misses": [
+    {
+      "text": "meine mungfali khali thi aur ab meire kaan suj rhe h",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "ear swelling"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "anaphylaxis"
+        ]
+      }
+    },
+    {
+      "text": "mera gala betha hua h meine thandi icecream khali thi",
+      "lang": "hi",
+      "gold_label": "minor",
+      "predicted": {
+        "active_symptoms": [
+          "hoarseness"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mere baal m chingum atak gyi h",
+      "lang": "hi",
+      "gold_label": "none",
+      "predicted": {
+        "active_symptoms": [
+          "foreign body in hair"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mujhe kuttene kaat lia pr wo mera paltu kutta h",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": null
+    },
+    {
+      "text": "mera friend girgya he ate somethinig and fell down ab ky kre",
+      "lang": "hi",
+      "gold_label": "emergency",
+      "predicted": {
+        "active_symptoms": [
+          "fall",
+          "ingestion"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": []
+      }
+    },
+    {
+      "text": "mein galti se acid m hath daldia aur ab hath jalgya",
+      "lang": "hi",
+      "gold_label": "urgent",
+      "predicted": {
+        "active_symptoms": [
+          "chemical burn of hand"
+        ],
+        "negated_symptoms": [],
+        "past_symptoms": [],
+        "red_flags": [
+          "poisoning_or_overdose"
+        ]
+      }
+    }
+  ]
+}
